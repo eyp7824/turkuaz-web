@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eyp7824.github.io/turkuaz-web/sitemap.xml
+Sitemap: https://turkuazwebbursa.com/sitemap.xml
