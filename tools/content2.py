@@ -229,3 +229,131 @@ add("rehber/tek-sayfa-mi-cok-sayfali-mi/",
     ],
     eyebrow="Rehber • Karşılaştırma",
     related=REL_ALL)
+
+add("rehber/sitem-neden-google-da-cikmiyor/",
+    "Web Sitem Neden Google'da Çıkmıyor? 8 Olası Neden",
+    "Web siteniz Google'da çıkmıyor mu? Olası 8 neden ve her biri için ne yapmanız gerektiğini, Search Console ile nasıl kontrol edeceğinizi anlattık.",
+    "Web Sitem Neden Google'da Çıkmıyor?",
+    "Yeni yaptırdığınız site arama sonuçlarında görünmüyorsa panik yapmayın. Çoğu zaman nedeni basittir ve düzeltilebilir.",
+    """
+<h2>Önce şunu kontrol edin: site Google'da kayıtlı mı?</h2>
+<p>Google'a <strong>site:siteadresiniz.com</strong> yazıp arayın. Sonuç çıkıyorsa Google siteyi biliyor demektir; sadece aradığınız kelimede üst sırada değilsiniz. Hiç sonuç çıkmıyorsa site henüz Google'a eklenmemiş ya da engellenmiş olabilir.</p>
+<h2>8 olası neden</h2>
+<h3>1. Site çok yeni</h3>
+<p>Yeni siteler Google tarafından bulunup değerlendirilene kadar günler, bazen haftalar geçer. Google Search Console'da siteyi ekleyip site haritasını göndermek süreci başlatır.</p>
+<h3>2. Search Console'a eklenmemiş</h3>
+<p>Google siteleri kendi de bulur ama göndermek sürecin hızlanmasına yardım eder. Siteyi Search Console'a ekleyin, doğrulayın ve <em>sitemap.xml</em> gönderin.</p>
+<h3>3. Site arama motorlarına kapatılmış olabilir</h3>
+<p>Bazen yapım aşamasında “arama motorlarından gizle” ayarı kalır. Sayfanın kodunda <em>noindex</em> ya da robots.txt'de engelleme olup olmadığına bakın.</p>
+<h3>4. İçerik çok az ya da başka yerlerin kopyası</h3>
+<p>Her sayfanın özgün ve işe yarar içeriği olmalı. Kopyalanmış metinler ya da birkaç cümlelik sayfalar sıralamada geride kalır.</p>
+<h3>5. Aranan kelimeye uygun içerik yok</h3>
+<p>“Bursa kuaför” diye aranıyorsa sitenizde bu kelimeler ve işletmeniz net yazmalı. Başlıkta ve içerikte şehir ve hizmet adı geçmeli.</p>
+<h3>6. Site yavaş ya da telefonda bozuk</h3>
+<p>Mobil uyum ve hız hem ziyaretçiyi hem Google'ı etkiler.</p>
+<h3>7. Rekabet çok yüksek</h3>
+<p>“Web tasarım” gibi genel bir kelimede yüzlerce firma yarışıyor. “Bursa esnaf web sitesi” gibi daha özel kelimelerle başlamak mantıklıdır.</p>
+<h3>8. Yerel görünürlük eksik</h3>
+<p>Yerel aramalarda Google İşletme Profili belirleyicidir. <a href="{UP}rehber/google-isletme-profili-nasil-acilir/">Profil açmayı</a> ihmal etmeyin.</p>
+<h2>Ne yapmalı? Kısa plan</h2>
+<ol>
+<li>Siteyi Search Console'a ekleyin ve site haritasını gönderin.</li>
+<li>Kontrol listesine göre eksikleri tamamlayın: <a href="{UP}rehber/web-sitesi-seo-kontrol-listesi/">SEO kontrol listesi</a>.</li>
+<li>Google İşletme Profilini açın.</li>
+<li>Düzenli, faydalı içerik ekleyin.</li>
+<li>Sabırlı olun; sonuçlar haftalar ya da aylar içinde gelir.</li>
+</ol>
+<p>Siteniz yeni ya da zayıfsa <a href="{UP}seo-hizmeti/">SEO hizmetimizden</a> destek alabilirsiniz. Kesin sıralama sözü vermeyiz, çünkü sıralamayı Google belirler.</p>
+""",
+    faq=[
+        ("Yeni site ne zaman Google'da çıkar?", "Genellikle günler ile haftalar arasında Google siteyi bulur; arama sonuçlarında yükselmesi daha uzun sürebilir. Search Console'a eklemek süreci hızlandırır."),
+        ("Sitemin Google'da olup olmadığını nasıl anlarım?", "Google'a site:siteadresiniz.com yazın. Sonuç çıkıyorsa Google siteyi biliyor demektir."),
+    ],
+    eyebrow="Rehber • Google'da Görünürlük",
+    related=REL_ALL)
+
+add("rehber/instagram-mi-web-sitesi-mi/",
+    "Instagram mı, Web Sitesi mi? Esnaf İçin Hangisi?",
+    "Esnaf için Instagram mı yoksa web sitesi mi daha iyi? İkisinin farkını, hangisi ne zaman işe yarar ve birlikte nasıl kullanılacağını anlattık.",
+    "Instagram mı, Web Sitesi mi?",
+    "Birçok esnaf “Instagram hesabım var, siteye gerek yok” diye düşünür. İkisi farklı işler yapar; en iyisi birlikte kullanmaktır.",
+    """
+<h2>Instagram'ın güçlü yanları</h2>
+<ul>
+<li>Hızlı başlanır, ücretsizdir.</li>
+<li>Fotoğraf ve video ile işinizi göstermek için çok iyidir.</li>
+<li>Takipçilerle doğrudan ilişki kurarsınız.</li>
+</ul>
+<h2>Instagram'ın zayıf yanları</h2>
+<ul>
+<li><strong>Google'da kalıcı görünürlük zayıftır:</strong> Müşteri “Nilüfer kuaför” diye aradığında Instagram gönderileri genellikle üst sıralarda olmaz.</li>
+<li><strong>Platforma bağlısınız:</strong> Hesap kapanır, kuralları değişir, erişim düşer.</li>
+<li><strong>Bilgi dağınıktır:</strong> Fiyat, adres ve çalışma saati gönderiler arasında kaybolur.</li>
+<li>Giriş yapmak istemeyen müşteri sayfayı görmekte zorlanabilir.</li>
+</ul>
+<h2>Web sitesinin güçlü yanları</h2>
+<ul>
+<li>Google aramalarında sizi bulunur kılar.</li>
+<li>Telefon, adres, harita, hizmetler ve fiyat tek yerde durur.</li>
+<li>Site <strong>size aittir</strong>, kimse kapatamaz.</li>
+<li>Profesyonel görünüm ve güven verir.</li>
+</ul>
+<h2>Karşılaştırma</h2>
+<table class="tbl"><thead><tr><th></th><th>Instagram</th><th>Web sitesi</th></tr></thead><tbody>
+<tr><td>Google'da bulunma</td><td>Sınırlı</td><td>Güçlü</td></tr>
+<tr><td>Bilgi düzeni</td><td>Dağınık</td><td>Düzenli</td></tr>
+<tr><td>Mülkiyet</td><td>Platformun</td><td>Sizin</td></tr>
+<tr><td>Başlangıç</td><td>Çok hızlı, ücretsiz</td><td>Hızlı ama yıllık alan adı ücreti var</td></tr>
+<tr><td>Görsel paylaşım</td><td>Çok iyi</td><td>İyi</td></tr>
+</tbody></table>
+<h2>En iyi yol: ikisini birlikte kullanmak</h2>
+<ol>
+<li>Instagram'da işinizi gösterin, takipçi kazanın.</li>
+<li>Profil bağlantısına web sitenizi koyun.</li>
+<li>Web sitesinde telefon, WhatsApp ve harita net olsun.</li>
+<li>Google İşletme Profilini açıp siteyi ona da bağlayın.</li>
+</ol>
+<p>Hızlı başlamak için <a href="{UP}tek-sayfa-web-sitesi/">tek sayfa web sitesi</a> yeterlidir. İşletmeler için gerekçelerin tamamı: <a href="{UP}rehber/isletme-icin-web-sitesi-neden-gerekli/">web sitesi neden gerekli?</a></p>
+""",
+    faq=[
+        ("Instagram varsa web sitesine gerek var mı?", "Evet. Instagram Google aramalarında kalıcı görünürlük sağlamaz ve platforma bağlıdır. Web sitesi size aittir ve aramalarda sizi bulunur kılar."),
+        ("Hangisi daha iyi?", "İkisi farklı işler yapar. Instagram işinizi göstermek, web sitesi aramalarda bulunmak ve güven vermek içindir. Birlikte kullanmak en iyisidir."),
+    ],
+    eyebrow="Rehber • Karşılaştırma",
+    related=REL_ALL)
+
+add("rehber/web-sitesi-yaptirirken-dikkat-edilecekler/",
+    "Web Sitesi Yaptırırken Dikkat Edilecek 10 Şey",
+    "Web sitesi yaptırırken dolandırılmamak ve doğru seçim yapmak için 10 kontrol maddesi: alan adı sahipliği, teklif, süre, yenileme, SEO ve daha fazlası.",
+    "Web Sitesi Yaptırırken Dikkat Edilecek 10 Şey",
+    "Web sitesi yaptırmadan önce bu 10 maddeyi sormak, sonradan yaşanabilecek sorunların çoğunu önler.",
+    """
+<h2>1. Alan adı kimin adına kayıtlı olacak?</h2>
+<p>Alan adı <strong>sizin adınıza</strong> olmalı. Firma kendi adına kaydederse ileride siteyi geri almak zorlaşabilir.</p>
+<h2>2. Fiyat net ve yazılı mı?</h2>
+<p>Teklif yazılı olmalı. Neyin dahil, neyin ayrı olduğu açık yazılmalı.</p>
+<h2>3. KDV dahil mi?</h2>
+<p>Bazı fiyatlar +KDV'dir. Toplam tutarı baştan sorun.</p>
+<h2>4. Yıllık yenileme ücreti ne kadar?</h2>
+<p>Alan adı ve barındırma her yıl yenilenir. İlk yıl indirimli, sonraki yıllar pahalı olabilir.</p>
+<h2>5. Teslim süresi yazılı mı?</h2>
+<p>Teslim tarihini ya da süreyi yazılı alın.</p>
+<h2>6. Site mobil uyumlu mu?</h2>
+<p>Teslimden önce siteyi kendi telefonunuzdan deneyin.</p>
+<h2>7. SEO hazırlığı dahil mi?</h2>
+<p>Başlık, açıklama ve site haritası gibi temel hazırlıkların pakete dahil olup olmadığını sorun. <a href="{UP}rehber/web-sitesi-seo-kontrol-listesi/">SEO kontrol listesine</a> bakabilirsiniz.</p>
+<h2>8. Değişiklik ve destek nasıl olacak?</h2>
+<p>Yayından sonra küçük değişiklikler ücretli mi? Kaç gün destek var?</p>
+<h2>9. Referans ve örnek iş var mı?</h2>
+<p>Firmanın yaptığı gerçek bir siteyi inceleyin. Bizim referansımız: <a href="https://turkuaz3d.com" rel="noopener">turkuaz3d.com</a>.</p>
+<h2>10. Dosyalar bana verilecek mi?</h2>
+<p>İleride başka bir firmaya geçmek isterseniz site dosyalarını almak hakkınız olmalı.</p>
+<h2>Çok iyi ve çok ucuz tekliflere dikkat</h2>
+<p>Piyasadan çok uzak düşük fiyatlar bazen eksik ya da sonradan ücretlendirilen kalemler barındırır. Teklifi madde madde karşılaştırın. Fiyat çerçevesi için <a href="{UP}web-sitesi-fiyatlari/">web sitesi fiyatları rehberine</a> bakabilirsiniz.</p>
+""",
+    faq=[
+        ("Web sitesi yaptırırken nelere dikkat etmeliyim?", "Alan adının sizin adınıza kayıtlı olması, net ve yazılı fiyat, KDV ve yenileme ücretleri, teslim süresi, mobil uyum, SEO hazırlığı ve destek koşulları en önemli noktalardır."),
+        ("Alan adı neden benim adıma olmalı?", "Alan adı sitenizin adresidir. Başkasının adına kayıtlıysa ileride siteyi başka bir yere taşımanız ya da alan adını geri almanız zorlaşabilir."),
+    ],
+    eyebrow="Rehber • Seçim Rehberi",
+    related=REL_ALL)

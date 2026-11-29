@@ -124,6 +124,9 @@ EXTRA["rehber/"] = """
 <li><a href="{UP}rehber/web-sitesi-ne-kadar-surede-yapilir/"><strong>Web Sitesi Ne Kadar Sürede Yapılır?</strong></a> Gerçekçi süreler ve süreyi uzatan nedenler.</li>
 <li><a href="{UP}rehber/alan-adi-nasil-alinir/"><strong>Alan Adı (Domain) Nasıl Alınır?</strong></a> Nelere dikkat etmeli?</li>
 <li><a href="{UP}rehber/web-sitesi-seo-kontrol-listesi/"><strong>Web Sitesi SEO Kontrol Listesi</strong></a> 10 maddede Google'a uygunluk.</li>
+<li><a href="{UP}rehber/sitem-neden-google-da-cikmiyor/"><strong>Web Sitem Neden Google'da Çıkmıyor?</strong></a> 8 olası neden ve çözüm.</li>
+<li><a href="{UP}rehber/instagram-mi-web-sitesi-mi/"><strong>Instagram mı, Web Sitesi mi?</strong></a> Esnaf için karşılaştırma.</li>
+<li><a href="{UP}rehber/web-sitesi-yaptirirken-dikkat-edilecekler/"><strong>Web Sitesi Yaptırırken Dikkat Edilecek 10 Şey</strong></a> Doğru seçim için kontrol listesi.</li>
 <li><a href="{UP}rehber/tek-sayfa-mi-cok-sayfali-mi/"><strong>Tek Sayfa mı, Çok Sayfalı Site mi?</strong></a> Hangisi size uygun?</li>
 </ul>
 """
