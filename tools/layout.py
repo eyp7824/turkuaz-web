@@ -14,10 +14,10 @@ def header_html(up, wa):
     home = up or "./"
     return ('<header class="header"><div class="container header-inner">'
             '<a class="brand" href="%s"><img src="%sfavicon.svg" alt="" width="34" height="34"><span>TURKUAZ <strong>WEB</strong></span></a>'
-            '<nav class="nav" id="main-nav" aria-label="Ana menü">%s</nav>'
-            '<div class="header-actions"><a class="btn btn-primary btn-sm" href="%s" target="_blank" rel="noopener noreferrer">Teklif Al</a>'
+            '<nav class="nav" id="main-nav" aria-label="Ana menü">%s<a class="nav-cta" href="%s" target="_blank" rel="noopener noreferrer">WhatsApp\'tan Teklif Al</a></nav>'
+            '<div class="header-actions"><a class="btn btn-primary btn-sm head-cta" href="%s" target="_blank" rel="noopener noreferrer">Teklif Al</a>'
             '<button class="menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="main-nav"><span></span></button></div>'
-            '</div></header>') % (home, up, nav, wa)
+            '</div></header>') % (home, up, nav, wa, wa)
 
 def footer_html(up):
     def a(u, t):
