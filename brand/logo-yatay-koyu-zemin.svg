@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="Turkuaz Web Bursa">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2cf0eb"/><stop offset="1" stop-color="#078a92"/></linearGradient></defs>
+<g transform="translate(8 8) scale(1.25)"><rect width="64" height="64" rx="16" fill="url(#g)"/>
+<rect x="11" y="13" width="42" height="11" rx="5.5" fill="#fff"/>
+<circle cx="17.5" cy="18.5" r="2" fill="#0a8d94"/><circle cx="23.5" cy="18.5" r="2" fill="#0a8d94"/><circle cx="29.5" cy="18.5" r="2" fill="#0a8d94"/>
+<rect x="27" y="26" width="10" height="26" rx="5" fill="#fff"/>
+<path d="M41 37v16l4.6-4 3.3 7.3 3.6-1.7-3.3-7.1 6-.4Z" fill="#071d2b" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+</g>
+<text x="104" y="50" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="1.5" fill="#ffffff">TURKUAZ <tspan fill="#2cf0eb">WEB</tspan></text>
+<text x="106" y="76" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="7" fill="#9fd5d8">BURSA</text>
+</svg>
