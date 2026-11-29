@@ -22,6 +22,10 @@ def esc(s):
     return html.escape(s, quote=True)
 
 def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
+    if slug in TD:
+        title, desc = TD[slug]
+    if slug in EXTRA:
+        body = body + EXTRA[slug]
     depth = slug.count("/") if slug else 0
     up = "../" * depth
     lead = lead.replace("{UP}", up)
@@ -36,6 +40,11 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
                       "telephone": "+905423954447", "email": "bilgi@turkuaz3d.com",
                       "areaServed": "Türkiye"},
     }]
+    if slug in ("tek-sayfa-web-sitesi/", "web-sitesi-fiyatlari/", "esnaf-web-sitesi/", "bursa-web-tasarim/"):
+        ld.append({"@context": "https://schema.org", "@type": "Service", "name": "Tek sayfa web sitesi tasarımı",
+                   "serviceType": "Web tasarım", "provider": {"@type": "ProfessionalService", "name": "Turkuaz Web Bursa", "url": BASE},
+                   "areaServed": {"@type": "Country", "name": "Türkiye"},
+                   "offers": {"@type": "Offer", "priceCurrency": "TRY", "price": "10000", "description": "Başlangıç fiyatı, en geç 2 günde teslim"}})
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": BASE}]
     if slug:
         crumbs.append({"@type": "ListItem", "position": 2, "name": h1, "item": canon})
@@ -102,7 +111,7 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 <div class="cta-actions"><a class="btn btn-primary" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline" href="mailto:bilgi@turkuaz3d.com">✉ bilgi@turkuaz3d.com</a></div>
 </div></section>
 </main>
-<footer class="footer"><div class="container"><span>© 2026 Turkuaz Web Bursa. Tüm hakları saklıdır.</span><span>Bursa merkezli • Türkiye geneli hizmet</span></div></footer>
+<footer class="footer"><div class="container"><span>© 2026 Turkuaz Web Bursa. Tüm hakları saklıdır.</span><span><a href="{up}hakkimizda/">Hakkımızda</a> · <a href="{up}iletisim/">İletişim</a> · <a href="{up}gizlilik/">Gizlilik</a></span></div></footer>
 {floats}
 </body>
 </html>
@@ -112,7 +121,9 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(out)
     return slug
 
+exec(open(os.path.join(HERE, "overrides.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "content2.py"), encoding="utf-8").read())
 
 # sitemap
 urls = [""] + [p for p in PAGES]

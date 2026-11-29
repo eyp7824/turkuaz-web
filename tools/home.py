@@ -10,12 +10,23 @@ floats = re.search(r'(<a class="float-btn float-call".*?</a>\s*<a class="float-b
 # head: yeni başlık/açıklama
 head = head.replace('<link rel="icon" href="favicon.svg" type="image/svg+xml">','<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">') if 'apple-touch-icon' not in head else head
 head = re.sub(r"<title>.*?</title>",
-              "<title>Web Tasarım ve Web Sitesi Yaptırma | Esnaf İçin 10.000 TL'den | Turkuaz Web Bursa</title>", head, flags=re.S)
+              "<title>Web Tasarım ve Web Sitesi Yaptırma | Turkuaz Web Bursa</title>", head, flags=re.S)
 head = re.sub(r'<meta name="description" content="[^"]*">',
-              '<meta name="description" content="Web tasarım ve web sitesi yaptırma: esnaf ve işletmeler için mobil uyumlu, Google\'a uygun siteler. Tek sayfa site 10.000 TL\'den, en geç 2 günde teslim. Bursa merkezli, Türkiye geneli hizmet.">', head)
+              '<meta name="description" content="Web tasarım ve web sitesi yaptırma: esnaf ve işletmeler için mobil uyumlu, Google\'a uygun siteler. Tek sayfa site 10.000 TL\'den, 2 günde teslim.">', head)
 if 'og:image' not in head:
     head = head.replace('<meta name="theme-color"', '<meta property="og:image" content="https://turkuazwebbursa.com/og-image.png">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="theme-color"',1)
 head = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Web Tasarım ve Web Sitesi Yaptırma | Turkuaz Web Bursa">', head)
+
+ORG = {"@context": "https://schema.org", "@graph": [
+  {"@type": "ProfessionalService", "@id": "https://turkuazwebbursa.com/#org", "name": "Turkuaz Web Bursa",
+   "url": "https://turkuazwebbursa.com/", "logo": "https://turkuazwebbursa.com/logo-512.png",
+   "image": "https://turkuazwebbursa.com/og-image.png", "telephone": "+905423954447", "email": "bilgi@turkuaz3d.com",
+   "areaServed": {"@type": "Country", "name": "Türkiye"},
+   "description": "Esnaf ve işletmeler için web tasarım ve SEO hizmeti"},
+  {"@type": "WebSite", "@id": "https://turkuazwebbursa.com/#site", "url": "https://turkuazwebbursa.com/",
+   "name": "Turkuaz Web Bursa", "inLanguage": "tr", "publisher": {"@id": "https://turkuazwebbursa.com/#org"}}]}
+head = re.sub(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"ProfessionalService".*?</script>\n?',
+              lambda m: '<script type="application/ld+json">' + json.dumps(ORG, ensure_ascii=False) + '</script>\n', head, flags=re.S)
 
 WA = ("https://wa.me/905423954447?text=Merhaba%20Turkuaz%20Web%20Bursa%2C%20i%C5%9Fletmem%20i%C3%A7in%20web%20sitesi%20"
       "yapt%C4%B1rmak%20istiyorum.%20Bilgi%20ve%20teklif%20alabilir%20miyim%3F")
@@ -166,7 +177,7 @@ body = f'''</head>
 <div class="cta-actions"><a class="btn btn-primary btn-lg" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline btn-lg" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline btn-lg" href="mailto:bilgi@turkuaz3d.com">✉ bilgi@turkuaz3d.com</a></div>
 </div></section>
 </main>
-<footer class="footer"><div class="container"><span>© 2026 Turkuaz Web Bursa. Tüm hakları saklıdır.</span><span>Bursa merkezli • Türkiye geneli hizmet</span></div></footer>
+<footer class="footer"><div class="container"><span>© 2026 Turkuaz Web Bursa. Tüm hakları saklıdır.</span><span><a href="hakkimizda/">Hakkımızda</a> · <a href="iletisim/">İletişim</a> · <a href="gizlilik/">Gizlilik</a></span></div></footer>
 {floats}
 <script>
 (function(){{var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){{els.forEach(function(e){{e.classList.add('in')}});return}}
