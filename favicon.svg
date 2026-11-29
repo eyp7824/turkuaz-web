@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="14" fill="#071d2b"/><path d="M32 8 53 20v24L32 56 11 44V20L32 8Z" stroke="#06ddd8" stroke-width="4" stroke-linejoin="round"/><path d="M20 28h24M20 36h24" stroke="#06ddd8" stroke-width="3.5" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Turkuaz Web">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2cf0eb"/><stop offset="1" stop-color="#078a92"/></linearGradient></defs>
+<rect width="64" height="64" rx="16" fill="url(#g)"/>
+<rect x="11" y="13" width="42" height="11" rx="5.5" fill="#fff"/>
+<circle cx="17.5" cy="18.5" r="2" fill="#0a8d94"/><circle cx="23.5" cy="18.5" r="2" fill="#0a8d94"/><circle cx="29.5" cy="18.5" r="2" fill="#0a8d94"/>
+<rect x="27" y="26" width="10" height="26" rx="5" fill="#fff"/>
+<path d="M41 37v16l4.6-4 3.3 7.3 3.6-1.7-3.3-7.1 6-.4Z" fill="#071d2b" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>
