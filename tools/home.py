@@ -20,7 +20,7 @@ head = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og
 ORG = {"@context": "https://schema.org", "@graph": [
   {"@type": "ProfessionalService", "@id": "https://turkuazwebbursa.com/#org", "name": "Turkuaz Web Bursa",
    "url": "https://turkuazwebbursa.com/", "logo": "https://turkuazwebbursa.com/logo-512.png",
-   "image": "https://turkuazwebbursa.com/og-image.png", "telephone": "+905423954447", "email": "bilgi@turkuaz3d.com",
+   "image": "https://turkuazwebbursa.com/og-image.png", "telephone": "+905423954447", "email": "bilgi@turkuazwebbursa.com",
    "areaServed": {"@type": "Country", "name": "Türkiye"},
    "description": "Esnaf ve işletmeler için web tasarım ve SEO hizmeti"},
   {"@type": "WebSite", "@id": "https://turkuazwebbursa.com/#site", "url": "https://turkuazwebbursa.com/",
@@ -174,7 +174,7 @@ body = f'''</head>
 <section id="iletisim" class="cta"><div class="container">
 <span class="eyebrow">İletişim</span><h2>Ücretsiz teklif alın, 2 günde sitenizi yayına alalım</h2>
 <p>İşletmenizi bir cümleyle anlatın, size uygun paketi ve net fiyatı hemen iletelim.</p>
-<div class="cta-actions"><a class="btn btn-primary btn-lg" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline btn-lg" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline btn-lg" href="mailto:bilgi@turkuaz3d.com">✉ bilgi@turkuaz3d.com</a></div>
+<div class="cta-actions"><a class="btn btn-primary btn-lg" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline btn-lg" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline btn-lg" href="mailto:bilgi@turkuazwebbursa.com">✉ bilgi@turkuazwebbursa.com</a></div>
 </div></section>
 </main>
 <footer class="footer"><div class="container"><span>© 2026 Turkuaz Web Bursa. Tüm hakları saklıdır.</span><span><a href="hakkimizda/">Hakkımızda</a> · <a href="iletisim/">İletişim</a> · <a href="gizlilik/">Gizlilik</a></span></div></footer>

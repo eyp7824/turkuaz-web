@@ -37,7 +37,7 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
         "description": desc, "url": canon, "inLanguage": "tr",
         "isPartOf": {"@type": "WebSite", "name": "Turkuaz Web Bursa", "url": BASE},
         "publisher": {"@type": "ProfessionalService", "name": "Turkuaz Web Bursa",
-                      "telephone": "+905423954447", "email": "bilgi@turkuaz3d.com",
+                      "telephone": "+905423954447", "email": "bilgi@turkuazwebbursa.com",
                       "areaServed": "Türkiye"},
     }]
     if slug in ("tek-sayfa-web-sitesi/", "web-sitesi-fiyatlari/", "esnaf-web-sitesi/", "bursa-web-tasarim/"):
@@ -108,7 +108,7 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 <section id="iletisim" class="cta"><div class="container">
 <span class="eyebrow">İletişim</span><h2>Web siteniz için ücretsiz teklif alın</h2>
 <p>İşletmenizi bir cümleyle anlatın, size uygun paketi ve net fiyatı hemen iletelim. Tek sayfa siteler 10.000 TL'den başlar ve en geç 2 günde teslim edilir.</p>
-<div class="cta-actions"><a class="btn btn-primary" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline" href="mailto:bilgi@turkuaz3d.com">✉ bilgi@turkuaz3d.com</a></div>
+<div class="cta-actions"><a class="btn btn-primary" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline" href="mailto:bilgi@turkuazwebbursa.com">✉ bilgi@turkuazwebbursa.com</a></div>
 </div></section>
 </main>
 <footer class="footer"><div class="container"><span>© 2026 Turkuaz Web Bursa. Tüm hakları saklıdır.</span><span><a href="{up}hakkimizda/">Hakkımızda</a> · <a href="{up}iletisim/">İletişim</a> · <a href="{up}gizlilik/">Gizlilik</a></span></div></footer>

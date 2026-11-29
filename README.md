@@ -14,4 +14,4 @@ Web tasarım ve SEO hizmeti sitesi: **https://turkuazwebbursa.com**
 Alan adı: Cloudflare'de kayıtlı, DNS GitHub Pages'e yönlendirilmiş (`CNAME` dosyası).
 
 ## İletişim
-WhatsApp / telefon: 0542 395 44 47 - bilgi@turkuaz3d.com
+WhatsApp / telefon: 0542 395 44 47 - bilgi@turkuazwebbursa.com

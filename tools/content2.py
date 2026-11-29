@@ -40,7 +40,7 @@ add("iletisim/",
 <h2>İletişim bilgileri</h2>
 <ul>
 <li><strong>WhatsApp ve telefon:</strong> <a href="tel:+905423954447">0542 395 44 47</a></li>
-<li><strong>E-posta:</strong> <a href="mailto:bilgi@turkuaz3d.com">bilgi@turkuaz3d.com</a></li>
+<li><strong>E-posta:</strong> <a href="mailto:bilgi@turkuazwebbursa.com">bilgi@turkuazwebbursa.com</a></li>
 <li><strong>Hizmet bölgesi:</strong> Bursa ve çevresi (yüz yüze), Türkiye geneli (online)</li>
 </ul>
 <h2>Teklif almak için ne yazmalısınız?</h2>
@@ -68,7 +68,7 @@ add("gizlilik/",
 <h2>Çerezler ve istatistik</h2>
 <p>Sitede reklam çerezi kullanmıyoruz. Sitenin barındırıldığı altyapı (GitHub Pages) ve arama motoru araçları (Google Search Console) teknik olarak ziyaret kayıtları tutabilir; bu kayıtlar ilgili hizmet sağlayıcıların gizlilik politikalarına tabidir.</p>
 <h2>Haklarınız</h2>
-<p>6698 sayılı KVKK kapsamında, hakkınızda tutulan bilgilere erişme, düzeltme ve silinmesini isteme haklarına sahipsiniz. Bu talepler için <a href="mailto:bilgi@turkuaz3d.com">bilgi@turkuaz3d.com</a> adresine yazabilirsiniz.</p>
+<p>6698 sayılı KVKK kapsamında, hakkınızda tutulan bilgilere erişme, düzeltme ve silinmesini isteme haklarına sahipsiniz. Bu talepler için <a href="mailto:bilgi@turkuazwebbursa.com">bilgi@turkuazwebbursa.com</a> adresine yazabilirsiniz.</p>
 <h2>Güncelleme</h2>
 <p>Bu bilgilendirme gerektiğinde güncellenebilir. Son güncelleme: 29 Kasım 2026.</p>
 """,
