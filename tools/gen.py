@@ -7,6 +7,7 @@ BASE = "https://turkuazwebbursa.com/"
 WA = ("https://wa.me/905423954447?text=Merhaba%20Turkuaz%20Web%2C%20web%20sitesi%20"
       "yapt%C4%B1rmak%20istiyorum.%20Bilgi%20ve%20teklif%20alabilir%20miyim%3F")
 
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "layout.py"), encoding="utf-8").read())
 idx = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 floats = re.search(r'(<a class="float-btn float-call".*?</a>\s*<a class="float-btn float-wa".*?</a>)', idx, re.S).group(1)
 
@@ -87,11 +88,7 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 </head>
 <body>
 <a class="skip" href="#icerik">İçeriğe geç</a>
-<header class="header"><div class="container header-inner">
-<a class="brand" href="{up or './'}"><img src="{up}favicon.svg" alt="" width="34" height="34"><span>TURKUAZ <strong>WEB</strong></span></a>
-<nav class="nav" aria-label="Ana menü">{nav}</nav>
-<a class="btn btn-primary" href="{WA}" target="_blank" rel="noopener noreferrer">Teklif Al</a>
-</div></header>
+{header_html(up, WA)}
 <main id="icerik">
 <section class="hero page-hero"><div class="container narrow">
 <nav class="crumbs" aria-label="Sayfa yolu"><a href="{up or './'}">Ana Sayfa</a> › <span>{esc(h1)}</span></nav>
@@ -111,8 +108,9 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 <div class="cta-actions"><a class="btn btn-primary" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline" href="mailto:bilgi@turkuazwebbursa.com">✉ bilgi@turkuazwebbursa.com</a></div>
 </div></section>
 </main>
-<footer class="footer"><div class="container"><span>© 2026 Turkuaz Web Bursa. Tüm hakları saklıdır.</span><span><a href="{up}hakkimizda/">Hakkımızda</a> · <a href="{up}iletisim/">İletişim</a> · <a href="{up}gizlilik/">Gizlilik</a></span></div></footer>
+{footer_html(up)}
 {floats}
+{MENU_JS}
 </body>
 </html>
 '''

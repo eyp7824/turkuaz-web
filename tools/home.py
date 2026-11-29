@@ -3,6 +3,7 @@ import re, json
 
 import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "layout.py"), encoding="utf-8").read())
 src = open(ROOT + "/index.html", encoding="utf-8").read()
 head = src[:src.index("</head>")]
 floats = re.search(r'(<a class="float-btn float-call".*?</a>\s*<a class="float-btn float-wa".*?</a>)', src, re.S).group(1)
@@ -64,11 +65,7 @@ head = re.sub(r'<script type="application/ld\+json">\{"@context":"https://schema
 body = f'''</head>
 <body>
 <a class="skip" href="#icerik">İçeriğe geç</a>
-<header class="header"><div class="container header-inner">
-<a class="brand" href="./"><img src="favicon.svg" alt="" width="34" height="34"><span>TURKUAZ <strong>WEB</strong></span></a>
-<nav class="nav" aria-label="Ana menü"><a href="bursa-web-tasarim/">Bursa Web Tasarım</a><a href="web-sitesi-fiyatlari/">Fiyatlar</a><a href="seo-hizmeti/">SEO</a><a href="esnaf-web-sitesi/">Esnaf</a><a href="rehber/">Rehber</a><a href="#iletisim">İletişim</a></nav>
-<a class="btn btn-primary" href="{WA}" target="_blank" rel="noopener noreferrer">Teklif Al</a>
-</div></header>
+{header_html("", WA)}
 <main id="icerik">
 
 <section class="hero home-hero"><div class="orb o1"></div><div class="orb o2"></div>
@@ -177,8 +174,9 @@ body = f'''</head>
 <div class="cta-actions"><a class="btn btn-primary btn-lg" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline btn-lg" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline btn-lg" href="mailto:bilgi@turkuazwebbursa.com">✉ bilgi@turkuazwebbursa.com</a></div>
 </div></section>
 </main>
-<footer class="footer"><div class="container"><span>© 2026 Turkuaz Web Bursa. Tüm hakları saklıdır.</span><span><a href="hakkimizda/">Hakkımızda</a> · <a href="iletisim/">İletişim</a> · <a href="gizlilik/">Gizlilik</a></span></div></footer>
+{footer_html("")}
 {floats}
+{MENU_JS}
 <script>
 (function(){{var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){{els.forEach(function(e){{e.classList.add('in')}});return}}
 var io=new IntersectionObserver(function(es){{es.forEach(function(x){{if(x.isIntersecting){{x.target.classList.add('in');io.unobserve(x.target)}}}})}},{{threshold:.12}});
