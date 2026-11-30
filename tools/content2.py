@@ -398,11 +398,18 @@ add('bursa-sanayi-uretim-firmasi-web-sitesi/',
     related=[r for r in REL_ALL] + [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmeler için web sitesi.")])
 
 add('bursa-ozel-yazilim/',
-    'Bursa Özel Yazılım ve Web Yazılım Hizmeti | Turkuaz Web Bursa',
-    'Bursa özel yazılım ve web yazılım hizmeti: işinize özel yazılım ihtiyacınızı anlatın, kapsama göre net teklif ve süre paylaşalım. Ücretsiz ön görüşme.',
-    'Bursa Özel Yazılım ve Web Yazılım',
-    'Hazır çözümlerin yetmediği durumlarda, işinize özel yazılım geliştiriyoruz. İhtiyacınızı anlatın; kapsama göre <strong>net teklif ve süre</strong> paylaşalım.',
-    '\n<h2>Özel yazılım ne zaman gerekir?</h2>\n<p>Hazır bir program ya da site, işinizin ihtiyacını karşılamıyorsa özel yazılım düşünülebilir. İhtiyaç küçük bir araç da olabilir, daha kapsamlı bir yazılım da. Önce ihtiyacı birlikte netleştiririz, sonra gerçekçi bir kapsam ve teklif çıkarırız.</p>\n<h2>Nasıl çalışırız?</h2>\n<ol>\n<li><strong>Görüşme:</strong> Ne yapmak istediğinizi dinleriz.</li>\n<li><strong>Kapsam ve teklif:</strong> Yapılacak işi ve süreyi yazılı olarak paylaşırız.</li>\n<li><strong>Geliştirme:</strong> Aşamalı ilerler, sonucu birlikte kontrol ederiz.</li>\n<li><strong>Teslim:</strong> Çalışan sürümü teslim eder ve gerekli açıklamayı yaparız.</li>\n</ol>\n<h2>Web sitesiyle birlikte</h2>\n<p>Web sitesi de gerekiyorsa <a href="{UP}web-tasarim/">web tasarım hizmetimize</a> bakabilirsiniz. Tek sayfa siteler 10.000 TL\'den başlar. Özel yazılım fiyatı kapsama göre teklifle belirlenir; sabit liste fiyatımız yoktur.</p>\n',
-    faq=[('Özel yazılım ne kadar tutar?', 'Fiyat yapılacak işin kapsamına göre değişir. İhtiyacınızı dinleyip yazılı teklif veririz.'), ('Ne kadar sürede teslim edilir?', 'Süre kapsama bağlıdır. Teklif sırasında yazılı olarak paylaşılır.'), ('Bursa dışındaki firmalara da yapıyor musunuz?', "Evet, telefon ve WhatsApp üzerinden Türkiye'nin her yerine hizmet veriyoruz.")],
-    eyebrow='Bursa • Özel Yazılım • Web Yazılım',
+    'Bursa Özel Yazılım: Mobil Uygulama, Web Yazılım | Turkuaz Web Bursa',
+    'Bursa özel yazılım hizmeti: mobil uygulama, web sitesi ve web yazılımı, kayıp cihaz bulma yazılımı. İhtiyacınızı anlatın, birlikte değerlendirelim.',
+    'Bursa Özel Yazılım: Mobil, Web ve Cihaz Yazılımı',
+    'Hazır çözümlerin yetmediği durumlarda işinize özel yazılım geliştiriyoruz: <strong>mobil uygulama, web sitesi ve web yazılımı, kayıp cihaz bulma yazılımı.</strong> İhtiyacınızı anlatın, birlikte değerlendirelim.',
+    '\n<h2>Hangi yazılımları yapıyoruz?</h2>\n<ul>\n<li><strong>Mobil uygulama:</strong> Telefon için işinize özel uygulamalar. Müşterilerinizle ya da ekibinizle iletişimi ve işleri kolaylaştıran araçlar.</li>\n<li><strong>Web sitesi ve web yazılımı:</strong> Tanıtım sitelerinin yanında, tarayıcıdan kullanılan yönetim paneli ve işe özel web uygulamaları.</li>\n<li><strong>Kayıp cihaz bulma yazılımı:</strong> Kaybolan cihazların bulunmasına yardımcı olmak için geliştirilen yazılımlar. Cihazın bulunacağına dair garanti verilmez; sonuç cihazın durumuna ve bağlantısına bağlıdır.</li>\n</ul>\n<h2>Özel yazılım ne zaman gerekir?</h2>\n<p>Hazır bir program ya da site işinizin ihtiyacını karşılamıyorsa özel yazılım düşünülebilir. İhtiyaç küçük bir araç da olabilir, daha kapsamlı bir yazılım da. Önce ihtiyacı birlikte netleştiririz, sonra kapsamı yazılı olarak paylaşırız.</p>\n<h2>Nasıl çalışırız?</h2>\n<ol>\n<li><strong>Görüşme:</strong> Ne yapmak istediğinizi dinleriz.</li>\n<li><strong>Kapsam:</strong> Yapılacak işi yazılı olarak netleştiririz.</li>\n<li><strong>Geliştirme:</strong> Aşamalı ilerler, sonucu birlikte kontrol ederiz.</li>\n<li><strong>Teslim:</strong> Çalışan sürümü teslim eder ve gerekli açıklamayı yaparız.</li>\n</ol>\n<h2>Web sitesiyle birlikte</h2>\n<p>Web sitesi de gerekiyorsa <a href="{UP}web-tasarim/">web tasarım hizmetimize</a> bakabilirsiniz.</p>\n',
+    faq=[('Hangi tür yazılımlar yapıyorsunuz?', 'Mobil uygulama, web sitesi ve web yazılımı, kayıp cihaz bulma yazılımı gibi işinize özel yazılımlar geliştiriyoruz.'), ('Kayıp cihaz bulma yazılımı cihazı kesin bulur mu?', 'Kesin sonuç garantisi verilmez. Cihazın bulunabilmesi cihazın durumuna ve bağlantısına bağlıdır.'), ('Bursa dışındaki firmalara da yapıyor musunuz?', "Evet, telefon ve WhatsApp üzerinden Türkiye'nin her yerine hizmet veriyoruz.")],
+    eyebrow='Bursa • Özel Yazılım • Mobil • Web',
     related=[r for r in REL_ALL] + [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmeler için web sitesi.")])
+
+# Ozel yazilim sayfasinda fiyat ve sure ifadesi olmasin (ortak CTA metnini bu sayfada sadelestir)
+_p = os.path.join(ROOT, "bursa-ozel-yazilim", "index.html")
+_s = open(_p, encoding="utf-8").read()
+_s = _s.replace("Web siteniz için ücretsiz teklif alın", "Yazılım ihtiyacınız için bizimle görüşün")
+_s = _s.replace("İşletmenizi bir cümleyle anlatın, size uygun paketi ve net fiyatı hemen iletelim. Tek sayfa siteler 10.000 TL'den başlar ve en geç 2 günde teslim edilir.", "İhtiyacınızı bir cümleyle anlatın, birlikte değerlendirelim.")
+open(_p, "w", encoding="utf-8").write(_s)
