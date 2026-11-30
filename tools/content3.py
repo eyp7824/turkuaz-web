@@ -84,6 +84,9 @@ add("osmangazi-web-tasarim/",
     f"""
 <h2>Osmangazi'de web tasarım</h2>
 <p>Turkuaz Web Bursa, Osmangazi'de Hamitler Mahallesi'nde ({ATOLYE}) hizmet veren bir web tasarım firmasıdır. Osmangazi'deki esnaf, atölye ve işletmeler için sade, hızlı ve anlaşılır web siteleri hazırlıyoruz.</p>
+<h2>Osmangazi ve Hamitler'de internet sitesi yapan yerler</h2>
+<p>“Osmangazi internet sitesi yapan yerler”, “Hamitler web tasarım” ya da “Osmangazi web sitesi yaptırma” diye arıyorsanız Turkuaz Web Bursa ofisi Hamitler Mahallesi'nde, Bostancı Caddesi'ndedir. Osmangazi'deki esnaf, atölye ve işletmeler için internet sitesini baştan sona hazırlıyoruz: tasarım, mobil uyum, Google'a uygun yapı, alan adı ve kurumsal e-posta desteği.</p>
+<p>Yüz yüze görüşmek isterseniz ofisimize gelebilir, isterseniz telefon ve WhatsApp'tan ilerleyebilirsiniz. Net fiyat ve teslim süresi başlamadan yazılı iletilir; tek sayfa siteler 10.000 TL'den başlar ve en geç 2 günde teslim edilir.</p>
 <h2>Mahalleler</h2>
 <p>Osmangazi'de şu mahallelerdeki işletmelere hizmet veriyoruz (Hamitler, Güneştepe, Hürriyet, Emek, Dereçavuşköy, Yiğitali, Mürseller, İsmetiye, Yunuseli):</p>
 <ul>
@@ -105,6 +108,8 @@ add("osmangazi-web-tasarim/",
 """,
     faq=[("Osmangazi'de web sitesi yaptırmak ne kadar?", "Tek sayfa web siteleri 10.000 TL'den başlar. Çok sayfalı kurumsal siteler kapsama göre teklifle yapılır."),
          ("Hangi Osmangazi mahallelerine hizmet veriyorsunuz?", "Hamitler, Güneştepe, Hürriyet, Emek, Dereçavuşköy, Yiğitali, Mürseller, İsmetiye, Yunuseli dahil tüm Osmangazi'ye hizmet veriyoruz."),
-         ("Ofisiniz nerede?", "Hamitler Mahallesi, Bostancı Caddesi No:5F, Osmangazi / Bursa.")],
+         ("Ofisiniz nerede?", "Hamitler Mahallesi, Bostancı Caddesi No:5F, Osmangazi / Bursa."),
+         ("Osmangazi'de internet sitesi yapan yerler var mı, siz de yapıyor musunuz?", "Evet. Turkuaz Web Bursa'nın ofisi Osmangazi, Hamitler'dedir ve esnaf ile işletmeler için internet sitesi yapıyoruz."),
+         ("Hamitler'de web sitesi yaptırmak istiyorum, nasıl başlarım?", "WhatsApp'tan işletmenizi bir cümleyle anlatın. Size net fiyat ve teslim süresini yazılı iletelim; isterseniz Hamitler'deki ofisimizde yüz yüze görüşürüz.")],
     eyebrow="Osmangazi • Mahalleler • Web Tasarım",
     related=REL_YEREL)

@@ -30,6 +30,8 @@ add("web-tasarim/",
 </ul>
 <h2>Kurumsal e-posta kurulumu</h2>
 <p>Alan adınıza bağlı bir e-posta adresi (örneğin bilgi@firmaniz.com) firmanıza güven verir. Siteyle birlikte kurumsal e-posta kurulumunda ve alan adı ile hosting konularında yardımcı oluyoruz.</p>
+<h2>İnternet sitesi yaptırmak isteyenler için</h2>
+<p>“İnternet sitesi yaptırma”, “web sitesi yapan firmalar” ya da “web tasarım firması” diye arayanlar genelde aynı şeyi istiyor: işletmesini internette düzgün gösteren, telefonda iyi açılan, net fiyatlı bir site. Turkuaz Web Bursa olarak Bursa'da, Osmangazi / Hamitler'deki ofisimizden bu işi sade bir süreçle yapıyoruz.</p>
 <h2>Hangi tür web siteleri yapıyoruz?</h2>
 <ul>
 <li><a href="{UP}tek-sayfa-web-sitesi/">Tek sayfa web sitesi</a>: Küçük işletmeler için en hızlı ve ekonomik çözüm. 10.000 TL'den, en geç 2 günde.</li>
@@ -412,6 +414,17 @@ add("bursa-web-tasarim/",
 <li>Kurs, eğitim merkezi ve atölyeler</li>
 <li>Usta, tadilat ve inşaat hizmetleri</li>
 </ul>
+<h2>Bursa'da internet sitesi yapan yerler: doğru firmayı nasıl seçersiniz?</h2>
+<p>Bursa'da internet sitesi yapan çok sayıda firma, ajans ve freelance çalışan var. “Bursa internet sitesi yapan yerler” ya da “Bursa web sitesi yapan firmalar” diye aradığınızda karşınıza onlarca seçenek çıkar. Karar vermeden önce şunlara bakmanızı öneririz:</p>
+<ul>
+<li><strong>Net fiyat:</strong> Başlamadan önce yazılı fiyat alın. Alan adı, hosting ve yıllık ücretlerin ayrı olup olmadığını sorun.</li>
+<li><strong>Teslim süresi:</strong> Süre yazılı belirtilmeli. Bizde tek sayfa siteler en geç 2 günde teslim edilir.</li>
+<li><strong>Mobil uyum:</strong> Ziyaretçilerin büyük bölümü telefondan girer. Site telefonda düzgün açılmalı.</li>
+<li><strong>Google'a uygunluk:</strong> Başlıklar, açıklamalar ve site haritası baştan doğru kurulmalı.</li>
+<li><strong>İletişim ve destek:</strong> Site yayına girdikten sonra ulaşabileceğiniz biri olmalı.</li>
+<li><strong>Yapılmış işler:</strong> Referans ya da örnek site isteyin. Biz de örnek olarak <a href="https://turkuaz3d.com" rel="noopener">turkuaz3d.com</a> sitesini tasarladık.</li>
+</ul>
+<p>Turkuaz Web Bursa, Osmangazi / Hamitler'de ofisi olan bir internet sitesi yapım firmasıdır. İsterseniz yüz yüze görüşebilir, isterseniz telefon ve WhatsApp'tan ilerleyebiliriz. Esnaf ve küçük işletmeler için <a href="{UP}esnaf-web-sitesi/">esnaf web sitesi</a>, firmalar için <a href="{UP}kurumsal-web-sitesi/">kurumsal web sitesi</a> hazırlıyoruz.</p>
 <h2>Bursa web tasarım fiyatları</h2>
 <p><a href="{UP}tek-sayfa-web-sitesi/">Tek sayfa web sitesi</a> <strong>10.000 TL'den</strong> başlar ve <strong>en geç 2 günde</strong> teslim edilir. Çok sayfalı <a href="{UP}kurumsal-web-sitesi/">kurumsal siteler</a> kapsama göre teklifle yapılır. Alan adı yıllık ayrı ücrettir ve teklifte açıkça yazılır. Fiyatları neyin belirlediğini <a href="{UP}web-sitesi-fiyatlari/">fiyat rehberimizde</a> anlattık.</p>
 <h2>Siteyle birlikte Google'da görünürlük</h2>
@@ -427,6 +440,8 @@ add("bursa-web-tasarim/",
         ("Bursa'da web sitesi yaptırmak ne kadar?", "Turkuaz Web Bursa'da tek sayfa web siteleri 10.000 TL'den başlar. Çok sayfalı kurumsal siteler kapsama göre teklifle yapılır."),
         ("Hangi Bursa ilçelerine hizmet veriyorsunuz?", "Osmangazi, Nilüfer, Yıldırım, Mudanya, Gemlik, İnegöl, Mustafakemalpaşa, Orhangazi, Karacabey, Gürsu, Kestel, İznik ve Yenişehir dahil tüm Bursa'ya hizmet veriyoruz."),
         ("Bursa dışındaki işletmelere de yapıyor musunuz?", "Evet. Türkiye'nin her yerindeki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
+        ("Bursa'da internet sitesi yapan yerler arasında nasıl seçim yapmalıyım?", "Net yazılı fiyat, teslim süresi, mobil uyum, Google'a uygun yapı, yayından sonra destek ve yapılmış işlere bakın. Turkuaz Web Bursa bu maddelerin hepsini başlamadan yazılı olarak paylaşır."),
+        ("Bursa'da internet sitesi yaptırmak ne kadar sürer?", "Turkuaz Web Bursa'da tek sayfa siteler en geç 2 günde teslim edilir. Çok sayfalı sitelerin süresi kapsama göre yazılı bildirilir."),
         ("Web sitem Bursa aramalarında çıkar mı?", "Siteyi Google'a uygun hazırlarız; ancak sıralamayı Google belirler, kesin söz vermeyiz. Yerel görünürlük için Google İşletme Profili ve SEO çalışması önerilir."),
     ],
     eyebrow="Bursa • Web Tasarım • Yerel İşletmeler",
