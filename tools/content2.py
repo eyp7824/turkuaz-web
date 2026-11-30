@@ -396,3 +396,13 @@ add('bursa-sanayi-uretim-firmasi-web-sitesi/',
     faq=[('Sanayi firması için web sitesi ne kadar?', "Tek sayfa siteler 10.000 TL'den başlar. Çok sayfalı kurumsal siteler kapsama göre teklifle yapılır."), ('Ürün kataloğu eklenebilir mi?', 'Ürün ve hizmet sayfaları eklenebilir. Kapsam teklif sırasında netleştirilir.'), ('Bursa dışındaki firmalara da yapıyor musunuz?', "Evet, telefon ve WhatsApp üzerinden Türkiye'nin her yerine hizmet veriyoruz.")],
     eyebrow='Bursa • Sanayi • Üretim Firmaları',
     related=[r for r in REL_ALL] + [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmeler için web sitesi.")])
+
+add('bursa-ozel-yazilim/',
+    'Bursa Özel Yazılım ve Web Yazılım Hizmeti | Turkuaz Web Bursa',
+    'Bursa özel yazılım ve web yazılım hizmeti: işinize özel yazılım ihtiyacınızı anlatın, kapsama göre net teklif ve süre paylaşalım. Ücretsiz ön görüşme.',
+    'Bursa Özel Yazılım ve Web Yazılım',
+    'Hazır çözümlerin yetmediği durumlarda, işinize özel yazılım geliştiriyoruz. İhtiyacınızı anlatın; kapsama göre <strong>net teklif ve süre</strong> paylaşalım.',
+    '\n<h2>Özel yazılım ne zaman gerekir?</h2>\n<p>Hazır bir program ya da site, işinizin ihtiyacını karşılamıyorsa özel yazılım düşünülebilir. İhtiyaç küçük bir araç da olabilir, daha kapsamlı bir yazılım da. Önce ihtiyacı birlikte netleştiririz, sonra gerçekçi bir kapsam ve teklif çıkarırız.</p>\n<h2>Nasıl çalışırız?</h2>\n<ol>\n<li><strong>Görüşme:</strong> Ne yapmak istediğinizi dinleriz.</li>\n<li><strong>Kapsam ve teklif:</strong> Yapılacak işi ve süreyi yazılı olarak paylaşırız.</li>\n<li><strong>Geliştirme:</strong> Aşamalı ilerler, sonucu birlikte kontrol ederiz.</li>\n<li><strong>Teslim:</strong> Çalışan sürümü teslim eder ve gerekli açıklamayı yaparız.</li>\n</ol>\n<h2>Web sitesiyle birlikte</h2>\n<p>Web sitesi de gerekiyorsa <a href="{UP}web-tasarim/">web tasarım hizmetimize</a> bakabilirsiniz. Tek sayfa siteler 10.000 TL\'den başlar. Özel yazılım fiyatı kapsama göre teklifle belirlenir; sabit liste fiyatımız yoktur.</p>\n',
+    faq=[('Özel yazılım ne kadar tutar?', 'Fiyat yapılacak işin kapsamına göre değişir. İhtiyacınızı dinleyip yazılı teklif veririz.'), ('Ne kadar sürede teslim edilir?', 'Süre kapsama bağlıdır. Teklif sırasında yazılı olarak paylaşılır.'), ('Bursa dışındaki firmalara da yapıyor musunuz?', "Evet, telefon ve WhatsApp üzerinden Türkiye'nin her yerine hizmet veriyoruz.")],
+    eyebrow='Bursa • Özel Yazılım • Web Yazılım',
+    related=[r for r in REL_ALL] + [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmeler için web sitesi.")])

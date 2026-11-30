@@ -389,6 +389,8 @@ add("bursa-web-tasarim/",
 <p>Bursa'da bir işletme sahibiyseniz müşterileriniz sizi büyük olasılıkla önce Google'da arıyor: “Nilüfer kuaför”, “Osmangazi oto yıkama”, “Bursa halı yıkama” gibi. Web siteniz ve Google İşletme Profiliniz bu aramalarda sizi görünür yapar. Turkuaz Web Bursa olarak yerel işletmelere sade, hızlı ve anlaşılır siteler hazırlıyoruz.</p>
 <h2>Bursa web tasarım firması mı, ajansı mı?</h2>
 <p>Turkuaz Web Bursa, Bursa merkezli bir web tasarım firmasıdır. Büyük ajans kadrolarına ve uzun toplantı süreçlerine girmeden, sizinle doğrudan konuşan tek bir ekiple çalışırsınız. Kurumsal web tasarım ve esnaf siteleri için yazılı teklif, net teslim süresi ve sade bir süreç sunarız.</p>
+<h2>Özel yazılım</h2>
+<p>Web sitesinin yanında işinize özel yazılım ihtiyaçlarınız için de çalışıyoruz. Ayrıntılar için <a href="{UP}bursa-ozel-yazilim/">Bursa özel yazılım</a> sayfamıza bakabilirsiniz.</p>
 <h2>Sektörünüze göre sayfalar</h2>
 <ul>
 <li><a href="{UP}bursa-avukat-web-tasarim/">Bursa avukat web tasarım</a></li>
