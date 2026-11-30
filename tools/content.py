@@ -28,6 +28,8 @@ add("web-tasarim/",
 <li><strong>Tek dokunuşla iletişim:</strong> Telefon, WhatsApp, e-posta ve harita bağlantıları ziyaretçiyi müşteriye çevirmek için ön plandadır.</li>
 <li><strong>Net teklif ve süre:</strong> Başlamadan önce fiyatı ve teslim süresini yazılı olarak paylaşırız.</li>
 </ul>
+<h2>Kurumsal e-posta kurulumu</h2>
+<p>Alan adınıza bağlı bir e-posta adresi (örneğin bilgi@firmaniz.com) firmanıza güven verir. Siteyle birlikte kurumsal e-posta kurulumunda ve alan adı ile hosting konularında yardımcı oluyoruz.</p>
 <h2>Hangi tür web siteleri yapıyoruz?</h2>
 <ul>
 <li><a href="{UP}tek-sayfa-web-sitesi/">Tek sayfa web sitesi</a>: Küçük işletmeler için en hızlı ve ekonomik çözüm. 10.000 TL'den, en geç 2 günde.</li>
@@ -385,6 +387,15 @@ add("bursa-web-tasarim/",
     """
 <h2>Bursa'da web sitesi yaptırmak isteyen işletmeler için</h2>
 <p>Bursa'da bir işletme sahibiyseniz müşterileriniz sizi büyük olasılıkla önce Google'da arıyor: “Nilüfer kuaför”, “Osmangazi oto yıkama”, “Bursa halı yıkama” gibi. Web siteniz ve Google İşletme Profiliniz bu aramalarda sizi görünür yapar. Turkuaz Web Bursa olarak yerel işletmelere sade, hızlı ve anlaşılır siteler hazırlıyoruz.</p>
+<h2>Bursa web tasarım firması mı, ajansı mı?</h2>
+<p>Turkuaz Web Bursa, Bursa merkezli bir web tasarım firmasıdır. Büyük ajans kadrolarına ve uzun toplantı süreçlerine girmeden, sizinle doğrudan konuşan tek bir ekiple çalışırsınız. Kurumsal web tasarım ve esnaf siteleri için yazılı teklif, net teslim süresi ve sade bir süreç sunarız.</p>
+<h2>Sektörünüze göre sayfalar</h2>
+<ul>
+<li><a href="{UP}bursa-avukat-web-tasarim/">Bursa avukat web tasarım</a></li>
+<li><a href="{UP}bursa-doktor-klinik-web-tasarim/">Bursa doktor ve klinik web tasarım</a></li>
+<li><a href="{UP}bursa-emlak-web-tasarim/">Bursa emlak web tasarım</a></li>
+<li><a href="{UP}bursa-sanayi-uretim-firmasi-web-sitesi/">Bursa sanayi ve üretim firmaları için web sitesi</a></li>
+</ul>
 <h2>Hizmet verdiğimiz bölgeler</h2>
 <p>Bursa merkezli çalışıyoruz ve şu ilçelerdeki işletmelere hizmet veriyoruz: Osmangazi, Nilüfer, Yıldırım, Mudanya, Gemlik, İnegöl, Mustafakemalpaşa, Orhangazi, Karacabey, Gürsu, Kestel, İznik ve Yenişehir. İsterseniz yüz yüze görüşebiliriz; Bursa dışındaki işletmelere de telefon ve WhatsApp üzerinden hizmet veriyoruz.</p>
 <h2>Bursa'da hangi işletmelere site yapıyoruz?</h2>

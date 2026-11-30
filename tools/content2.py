@@ -357,3 +357,42 @@ add("rehber/web-sitesi-yaptirirken-dikkat-edilecekler/",
     ],
     eyebrow="Rehber • Seçim Rehberi",
     related=REL_ALL)
+
+
+# ------------------------------------------------------------------ SEKTOR SAYFALARI
+add('bursa-avukat-web-tasarim/',
+    'Bursa Avukat Web Sitesi | Hukuk Bürosu Web Tasarım | Turkuaz Web Bursa',
+    "Bursa avukat ve hukuk büroları için web tasarım: güven veren, mobil uyumlu ve Google'a uygun site. Tek sayfa siteler 10.000 TL'den, en geç 2 günde teslim.",
+    'Bursa Avukat Web Tasarım',
+    "Hukuk büronuzu internette ciddi ve anlaşılır biçimde tanıtan, telefondan kolay açılan web siteleri hazırlıyoruz. Tek sayfa siteler <strong>10.000 TL'den</strong>, <strong>en geç 2 günde</strong>.",
+    '\n<h2>Avukat web sitesi neden önemli?</h2>\n<p>Hukuki destek arayan kişiler çoğu zaman önce Google\'da arama yapar: “Bursa boşanma avukatı”, “Nilüfer iş hukuku”. Net bir web sitesi büronuzun çalışma alanlarını, adresini ve iletişim bilgisini bu kişilere birkaç saniyede gösterir.</p>\n<h2>Sitede neler bulunur?</h2>\n<ul>\n<li>Büro tanıtımı ve çalışma alanları</li>\n<li>Adres, harita, telefon ve WhatsApp bağlantısı</li>\n<li>Sık sorulan sorular bölümü</li>\n<li>Mobil uyumlu, hızlı ve temiz tasarım</li>\n</ul>\n<p>Not: Barolar avukat reklamlarını kurallara bağlamıştır. İçerikleri sizin onayınızla ve meslek kurallarına dikkat ederek hazırlarız; reklam yasağı kapsamındaki ifadeleri sizin onayınız olmadan yazmayız.</p>\n<h2>Fiyat ve süre</h2>\n<p><a href="{UP}tek-sayfa-web-sitesi/">Tek sayfa web sitesi</a> 10.000 TL\'den başlar ve en geç 2 günde teslim edilir. Çok sayfalı siteler için <a href="{UP}kurumsal-web-sitesi/">kurumsal web sitesi</a> sayfamıza bakabilirsiniz.</p>\n',
+    faq=[('Avukat web sitesi ne kadar?', "Tek sayfa web siteleri 10.000 TL'den başlar. Çok sayfalı siteler kapsama göre teklifle yapılır."), ("Site Google'da çıkar mı?", "Siteyi Google'a uygun hazırlarız; ancak sıralamayı Google belirler, kesin söz vermeyiz. Yerel görünürlük için SEO ve Google İşletme Profili önerilir."), ('Bursa dışındaki bürolara da yapıyor musunuz?', "Evet, telefon ve WhatsApp üzerinden Türkiye'nin her yerine hizmet veriyoruz.")],
+    eyebrow='Bursa • Avukat • Hukuk Bürosu',
+    related=[r for r in REL_ALL] + [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmeler için web sitesi.")])
+add('bursa-doktor-klinik-web-tasarim/',
+    'Bursa Doktor ve Klinik Web Sitesi | Web Tasarım | Turkuaz Web Bursa',
+    "Bursa doktor, diş kliniği ve sağlık işletmeleri için web tasarım: mobil uyumlu, randevuya yönlendiren site. Tek sayfa siteler 10.000 TL'den, 2 günde teslim.",
+    'Bursa Doktor ve Klinik Web Tasarım',
+    "Muayenehane ve kliniğinizi hastalarınıza anlaşılır biçimde tanıtan, telefondan hızlı açılan web siteleri hazırlıyoruz. <strong>10.000 TL'den, en geç 2 günde.</strong>",
+    '\n<h2>Klinik ve doktor web sitesi neden önemli?</h2>\n<p>Hastalar doktor ve klinik seçerken önce internette arar: “Bursa diş kliniği”, “Osmangazi dahiliye”. Adres, çalışma saatleri, telefon ve harita bilgisi net olan bir site, randevu sürecini kolaylaştırır.</p>\n<h2>Sitede neler bulunur?</h2>\n<ul>\n<li>Hizmetler ve uzmanlık alanları</li>\n<li>Adres, harita, çalışma saatleri, telefon ve WhatsApp</li>\n<li>Sık sorulan sorular</li>\n<li>Mobil uyumlu, hızlı ve sade tasarım</li>\n</ul>\n<p>Not: Sağlık hizmetlerinin tanıtımı mevzuata tabidir. İçerikleri sizin onayınızla hazırlar, tedavi sonucu vaadi veya kesin iyileşme iddiası yazmayız.</p>\n<h2>Fiyat ve süre</h2>\n<p><a href="{UP}tek-sayfa-web-sitesi/">Tek sayfa web sitesi</a> 10.000 TL\'den başlar, en geç 2 günde teslim edilir. Google\'da görünmek için <a href="{UP}rehber/google-isletme-profili-nasil-acilir/">Google İşletme Profili</a> rehberimize de bakabilirsiniz.</p>\n',
+    faq=[('Klinik web sitesi ne kadar?', "Tek sayfa web siteleri 10.000 TL'den başlar. Çok sayfalı siteler kapsama göre teklifle yapılır."), ('Online randevu sistemi var mı?', 'Telefon ve WhatsApp ile randevuya yönlendiren bağlantılar eklenir. Ayrı bir randevu yazılımı gerekiyorsa teklif sırasında konuşuruz.'), ("Site Google'da çıkar mı?", "Siteyi Google'a uygun hazırlarız; sıralamayı Google belirler, kesin söz vermeyiz.")],
+    eyebrow='Bursa • Doktor • Klinik',
+    related=[r for r in REL_ALL] + [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmeler için web sitesi.")])
+add('bursa-emlak-web-tasarim/',
+    'Bursa Emlak Web Sitesi | Emlak Ofisi Web Tasarım | Turkuaz Web Bursa',
+    "Bursa emlak ofisleri ve gayrimenkul danışmanları için web tasarım: ilan ve iletişim odaklı, mobil uyumlu site. Tek sayfa siteler 10.000 TL'den, 2 günde teslim.",
+    'Bursa Emlak Web Tasarım',
+    "Emlak ofisinizi ve danışmanlığınızı müşterilerinize güvenle tanıtan, telefondan hızlı açılan web siteleri hazırlıyoruz. <strong>10.000 TL'den, en geç 2 günde.</strong>",
+    '\n<h2>Emlak web sitesi neden önemli?</h2>\n<p>Ev ya da iş yeri arayanlar önce internette bakar: “Nilüfer satılık daire”, “Osmangazi kiralık dükkan”. Ofisinizin tanıtımı, hizmet bölgeleri ve iletişim bilgileri net olan bir site güven verir.</p>\n<h2>Sitede neler bulunur?</h2>\n<ul>\n<li>Ofis tanıtımı ve hizmet bölgeleri</li>\n<li>Seçili ilanlar için sayfa ya da ilan platformlarına bağlantı</li>\n<li>Telefon, WhatsApp ve harita bağlantısı</li>\n<li>Mobil uyumlu, hızlı ve sade tasarım</li>\n</ul>\n<p>Not: Yüzlerce ilanın otomatik yönetildiği büyük ilan portalı yazılımı kurmuyoruz; tek sayfa ve kurumsal tanıtım siteleri hazırlıyoruz.</p>\n<h2>Fiyat ve süre</h2>\n<p><a href="{UP}tek-sayfa-web-sitesi/">Tek sayfa web sitesi</a> 10.000 TL\'den başlar ve en geç 2 günde teslim edilir. Detaylar için <a href="{UP}web-sitesi-fiyatlari/">fiyat rehberine</a> bakabilirsiniz.</p>\n',
+    faq=[('Emlak web sitesi ne kadar?', "Tek sayfa web siteleri 10.000 TL'den başlar. Çok sayfalı siteler kapsama göre teklifle yapılır."), ('İlanları sitede yönetebilir miyim?', 'Otomatik ilan yönetim yazılımı kurmuyoruz. Seçili ilanlar için sayfa ekleyebilir veya ilan platformlarına bağlantı verebiliriz.'), ("Site Google'da çıkar mı?", "Siteyi Google'a uygun hazırlarız; sıralamayı Google belirler, kesin söz vermeyiz.")],
+    eyebrow='Bursa • Emlak • Gayrimenkul',
+    related=[r for r in REL_ALL] + [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmeler için web sitesi.")])
+add('bursa-sanayi-uretim-firmasi-web-sitesi/',
+    'Bursa Sanayi ve Üretim Firması Web Sitesi | Turkuaz Web Bursa',
+    "Bursa'daki sanayi ve üretim firmaları için kurumsal web sitesi: ürünler, kapasite ve iletişim bilgisi net, mobil uyumlu. Tek sayfa siteler 10.000 TL'den başlar.",
+    'Bursa Sanayi ve Üretim Firmaları İçin Web Sitesi',
+    "Atölye, fabrika ve üretim firmanızı müşterilerinize güvenle tanıtan kurumsal web siteleri hazırlıyoruz. <strong>Tek sayfa siteler 10.000 TL'den.</strong>",
+    '\n<h2>Üretim firmasının web sitesi neden önemli?</h2>\n<p>Bursa\'da sanayi ve üretim firmaları için yeni müşteri ve tedarikçi çoğu zaman internetten bulunur. Ne ürettiğiniz, hangi hizmeti verdiğiniz ve nasıl ulaşılacağınız net bir sitede toplandığında teklif talepleri kolaylaşır.</p>\n<h2>Sitede neler bulunur?</h2>\n<ul>\n<li>Firma tanıtımı, ürün ve hizmetler</li>\n<li>Kapasite ve çalışma alanı bilgisi (sizin verdiğiniz bilgilerle)</li>\n<li>Adres, harita, telefon, WhatsApp ve teklif bağlantısı</li>\n<li>Mobil uyumlu, hızlı ve temiz tasarım</li>\n</ul>\n<h2>Fiyat ve süre</h2>\n<p>Küçük firmalar için <a href="{UP}tek-sayfa-web-sitesi/">tek sayfa web sitesi</a> 10.000 TL\'den başlar. Ürün ve hizmet sayfalı siteler için <a href="{UP}kurumsal-web-sitesi/">kurumsal web sitesi</a> sayfamıza bakın; kapsama göre teklif veririz.</p>\n',
+    faq=[('Sanayi firması için web sitesi ne kadar?', "Tek sayfa siteler 10.000 TL'den başlar. Çok sayfalı kurumsal siteler kapsama göre teklifle yapılır."), ('Ürün kataloğu eklenebilir mi?', 'Ürün ve hizmet sayfaları eklenebilir. Kapsam teklif sırasında netleştirilir.'), ('Bursa dışındaki firmalara da yapıyor musunuz?', "Evet, telefon ve WhatsApp üzerinden Türkiye'nin her yerine hizmet veriyoruz.")],
+    eyebrow='Bursa • Sanayi • Üretim Firmaları',
+    related=[r for r in REL_ALL] + [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmeler için web sitesi.")])
