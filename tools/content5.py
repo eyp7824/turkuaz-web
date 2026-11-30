@@ -9,7 +9,7 @@ for _slug in _SAYFALAR:
     if "Hizmet verdiğimiz bölgeler" in _s:
         continue
     _sec = ('<h2>Hizmet verdiğimiz bölgeler</h2>\n'
-            '<p>Bursa merkezliyiz. Osmangazi (Hamitler, Güneştepe, Hürriyet, Emek, Dereçavuşköy, Yiğitali, Mürseller, İsmetiye, Yunuseli), Nilüfer, Yıldırım, Mudanya, Gemlik ve İnegöl başta olmak üzere tüm Bursa\'daki işletmelere hizmet veriyoruz. Ofisimiz Osmangazi, Hamitler\'dedir. '
+            '<p>Bursa merkezliyiz. Osmangazi (Hamitler, Güneştepe, Hürriyet, Emek, Dereçavuşköy, Yiğitali, Mürseller, İsmetiye, Yunuseli), Nilüfer, Yıldırım, Mudanya, Gemlik ve İnegöl başta olmak üzere tüm Bursa\'daki işletmelere hizmet veriyoruz. Bursa\'ya yakın Yalova, Balıkesir, Kocaeli, Sakarya, İstanbul, Bilecik, Eskişehir ve Çanakkale\'deki işletmelere, ayrıca Türkiye\'nin her yerine telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz. Ofisimiz Osmangazi, Hamitler\'dedir. '
             'Bölgelere göre ayrıntı için <a href="../osmangazi-web-tasarim/">Osmangazi web tasarım</a> ve <a href="../bursa-web-tasarim/">Bursa web tasarım</a> sayfalarına bakabilirsiniz.</p>\n')
     _s = _s.replace("</div></article>", _sec + "</div></article>", 1)
     open(_p, "w", encoding="utf-8").write(_s)
