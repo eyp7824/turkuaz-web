@@ -27,7 +27,8 @@ ILCELER = [
 def _liste(prefix, items, self_slug=None, suffix="-web-tasarim/"):
     return "".join('<li><a href="{UP}%s%s%s">%s web tasarım</a></li>\n' % (prefix, s, suffix, a) for s, a, *_ in items if s != self_slug)
 
-def _body(ad, ek, kind, kardes, extra_h2):
+def _body(ad, ek, kind, kardes, extra_h2, bslug="osmangazi"):
+    kat = "".join('<li><a href="{UP}%s-%s/">%s %s</a></li>\n' % (bslug, k, ad if kind == "ilce" else "Osmangazi", n) for k, n in (('ozel-yazilim','özel yazılım'),('seo-hizmeti','SEO hizmeti'),('kurumsal-web-sitesi','kurumsal web sitesi'),('esnaf-web-sitesi','esnaf web sitesi')))
     yer = "%s Mahallesi, Osmangazi" % ad if kind == "mah" else "%s" % ad
     return f"""
 <h2>{ad} web tasarım: işletmenizi Google'da görünür yapın</h2>
@@ -41,6 +42,9 @@ def _body(ad, ek, kind, kardes, extra_h2):
 <li><strong>Kurumsal e-posta:</strong> Alan adınıza bağlı e-posta adresi kurulumunda yardımcı oluyoruz.</li>
 </ul>
 {extra_h2}
+<h2>{ad} için hizmetlerimiz</h2>
+<ul>
+{kat}</ul>
 <h2>Yakın bölgeler</h2>
 <ul>
 {kardes}</ul>
@@ -86,7 +90,7 @@ for s, ad, ek in ILCELER:
         "%s, Bursa için web tasarım: esnaf ve işletmelere mobil uyumlu, Google'a uygun site. Tek sayfa siteler 10.000 TL'den, en geç 2 günde teslim." % ad,
         "%s Web Tasarım" % ad,
         "%s'deki esnaf ve işletmeler için mobil uyumlu, hızlı ve Google'a uygun web siteleri. <strong>Tek sayfa siteler 10.000 TL'den, en geç 2 günde.</strong>" % ad,
-        _body(ad, ek, "ilce", kardes, f'<h2>{ad} için görüşme</h2>\n<p>Telefon, WhatsApp ve online görüşmeyle işinizi başlatabiliriz. Yüz yüze görüşmek isterseniz ofisimiz Osmangazi, Hamitler\'dedir ({ATOLYE}).</p>'),
+        _body(ad, ek, "ilce", kardes, bslug=s, extra_h2=f'<h2>{ad} için görüşme</h2>\n<p>Telefon, WhatsApp ve online görüşmeyle işinizi başlatabiliriz. Yüz yüze görüşmek isterseniz ofisimiz Osmangazi, Hamitler\'dedir ({ATOLYE}).</p>'),
         faq=[("%s'de web sitesi yaptırmak ne kadar?" % ad, "Tek sayfa web siteleri 10.000 TL'den başlar. Çok sayfalı kurumsal siteler kapsama göre teklifle yapılır."),
              ("%s'deki işletmem Google'da çıkar mı?" % ad, "Siteyi Google'a uygun hazırlarız; ancak sıralamayı Google belirler, kesin söz vermeyiz."),
              ("%s'den uzaktan çalışabilir miyiz?" % ad, "Evet. Telefon, WhatsApp ve online görüşmeyle sorunsuz ilerliyoruz.")],
@@ -117,6 +121,7 @@ add("osmangazi-web-tasarim/",
 <li><a href="{{UP}}tek-sayfa-web-sitesi/">Tek sayfa web sitesi</a>: 10.000 TL'den, en geç 2 günde.</li>
 <li><a href="{{UP}}kurumsal-web-sitesi/">Kurumsal web sitesi</a>: Kapsama göre teklifle.</li>
 <li><a href="{{UP}}seo-hizmeti/">SEO ve yerel SEO</a>: Google'da görünürlük çalışması.</li>
+<li><a href="{{UP}}osmangazi-esnaf-web-sitesi/">Osmangazi esnaf web sitesi</a>, <a href="{{UP}}osmangazi-kurumsal-web-sitesi/">kurumsal web sitesi</a>, <a href="{{UP}}osmangazi-seo-hizmeti/">SEO hizmeti</a>, <a href="{{UP}}osmangazi-ozel-yazilim/">özel yazılım</a></li>
 <li><a href="{{UP}}bursa-ozel-yazilim/">Özel yazılım</a>: Mobil, web ve cihaz yazılımı.</li>
 </ul>
 <h2>Ofisimiz</h2>
