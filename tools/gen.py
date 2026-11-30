@@ -124,6 +124,7 @@ exec(open(os.path.join(HERE, "content.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content2.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content3.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content4.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "content5.py"), encoding="utf-8").read())
 
 # sitemap
 urls = [""] + [p for p in PAGES]
