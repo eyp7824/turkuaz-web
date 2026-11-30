@@ -164,3 +164,12 @@ h2{font-size:clamp(1.5rem,3.6vw,2.3rem);margin:8px 0 12px}.lead{color:var(--mute
 .menu-btn{margin-left:auto}
 .nav .nav-cta{display:block;margin-top:14px;text-align:center;background:var(--cyan);color:var(--navy);border-radius:999px;padding:15px 18px;font-weight:800;border-bottom:0}
 }
+
+.loc{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;margin:34px auto 0;max-width:980px;text-align:left;align-items:stretch}
+.loc-text{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:24px}
+.loc-text h3{margin:0 0 10px}.loc-text address{font-style:normal;margin-bottom:18px;line-height:1.6;color:#e2f3f5}
+.loc-map{border-radius:18px;overflow:hidden;min-height:280px;border:1px solid rgba(255,255,255,.14)}
+.loc-map iframe{width:100%;height:100%;min-height:280px;border:0;display:block}
+.prose .loc{max-width:none;margin:28px 0}.prose .loc-text{background:#f2f8f9;border:1px solid #d6e6e9;color:#0b2a35}.prose .loc-text address{color:#0b2a35}
+@media(max-width:760px){.loc{grid-template-columns:1fr}.loc-map,.loc-map iframe{min-height:240px}}
+.prose .loc-text .btn,.prose .loc-text .btn:visited{color:#06222c;text-decoration:none}

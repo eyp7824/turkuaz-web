@@ -41,8 +41,11 @@ add("iletisim/",
 <ul>
 <li><strong>WhatsApp ve telefon:</strong> <a href="tel:+905423954447">0542 395 44 47</a></li>
 <li><strong>E-posta:</strong> <a href="mailto:bilgi@turkuazwebbursa.com">bilgi@turkuazwebbursa.com</a></li>
+<li><strong>Adres:</strong> Hamitler Mahallesi, Bostancı Caddesi No:5F, 16160 Osmangazi / Bursa</li>
 <li><strong>Hizmet bölgesi:</strong> Bursa ve çevresi (yüz yüze), Türkiye geneli (online)</li>
 </ul>
+<h2>Konum</h2>
+<div class="loc"><div class="loc-text"><h3>📍 Adresimiz</h3><address>Hamitler Mahallesi, Bostancı Caddesi No:5F<br>16160 Osmangazi / Bursa</address><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Turkuaz%203D%2C%20Hamitler%20Mahallesi%2C%20Bostanc%C4%B1%20Caddesi%20No%3A5F%2C%20Osmangazi%2FBursa&amp;destination_place_id=ChIJVaBnoe2MlicReTWnbVpiZPc&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">📍 Yol Tarifi Al</a></div><div class="loc-map"><iframe title="Turkuaz Web Bursa konum haritası, Osmangazi Bursa" src="https://www.google.com/maps?q=Turkuaz%203D%2C%20Bostanc%C4%B1%20Caddesi%20No%3A5F%2C%20Hamitler%2C%20Osmangazi%2C%20Bursa&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>
 <h2>Teklif almak için ne yazmalısınız?</h2>
 <p>WhatsApp'tan şu bilgileri kısaca yazmanız yeterli:</p>
 <ol>

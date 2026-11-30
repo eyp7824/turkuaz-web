@@ -9,7 +9,7 @@ head = src[:src.index("</head>")]
 floats = re.search(r'(<a class="float-btn float-call".*?</a>\s*<a class="float-btn float-wa".*?</a>)', src, re.S).group(1)
 
 STYLE_VER = True
-head = re.sub(r'href="style\.css(\?v=\w+)?"', 'href="style.css?v=83744727"', head)
+head = re.sub(r'href="style\.css(\?v=\w+)?"', 'href="style.css?v=76c174e1"', head)
 
 # head: yeni başlık/açıklama
 head = head.replace('<link rel="icon" href="favicon.svg" type="image/svg+xml">','<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">') if 'apple-touch-icon' not in head else head
@@ -25,6 +25,7 @@ ORG = {"@context": "https://schema.org", "@graph": [
   {"@type": "ProfessionalService", "@id": "https://turkuazwebbursa.com/#org", "name": "Turkuaz Web Bursa",
    "url": "https://turkuazwebbursa.com/", "logo": "https://turkuazwebbursa.com/logo-512.png",
    "image": "https://turkuazwebbursa.com/og-image.png", "telephone": "+905423954447", "email": "bilgi@turkuazwebbursa.com",
+   "address": {"@type": "PostalAddress", "streetAddress": "Hamitler Mahallesi, Bostancı Caddesi No:5F", "addressLocality": "Osmangazi", "addressRegion": "Bursa", "postalCode": "16160", "addressCountry": "TR"},
    "areaServed": {"@type": "Country", "name": "Türkiye"},
    "description": "Esnaf ve işletmeler için web tasarım ve SEO hizmeti"},
   {"@type": "WebSite", "@id": "https://turkuazwebbursa.com/#site", "url": "https://turkuazwebbursa.com/",
@@ -175,6 +176,7 @@ body = f'''</head>
 <span class="eyebrow">İletişim</span><h2>Ücretsiz teklif alın, 2 günde sitenizi yayına alalım</h2>
 <p>İşletmenizi bir cümleyle anlatın, size uygun paketi ve net fiyatı hemen iletelim.</p>
 <div class="cta-actions"><a class="btn btn-primary btn-lg" href="{WA}" target="_blank" rel="noopener noreferrer">WhatsApp ile İletişim</a><a class="btn btn-outline btn-lg" href="tel:+905423954447">☎ 0542 395 44 47</a><a class="btn btn-outline btn-lg" href="mailto:bilgi@turkuazwebbursa.com">✉ bilgi@turkuazwebbursa.com</a></div>
+<div class="loc"><div class="loc-text"><h3>📍 Adresimiz</h3><address>Hamitler Mahallesi, Bostancı Caddesi No:5F<br>16160 Osmangazi / Bursa</address><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Turkuaz%203D%2C%20Hamitler%20Mahallesi%2C%20Bostanc%C4%B1%20Caddesi%20No%3A5F%2C%20Osmangazi%2FBursa&amp;destination_place_id=ChIJVaBnoe2MlicReTWnbVpiZPc&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">📍 Yol Tarifi Al</a></div><div class="loc-map"><iframe title="Turkuaz Web Bursa konum haritası, Osmangazi Bursa" src="https://www.google.com/maps?q=Turkuaz%203D%2C%20Bostanc%C4%B1%20Caddesi%20No%3A5F%2C%20Hamitler%2C%20Osmangazi%2C%20Bursa&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>
 </div></section>
 </main>
 {footer_html("")}
