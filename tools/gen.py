@@ -122,6 +122,7 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 exec(open(os.path.join(HERE, "overrides.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content2.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "content3.py"), encoding="utf-8").read())
 
 # sitemap
 urls = [""] + [p for p in PAGES]
