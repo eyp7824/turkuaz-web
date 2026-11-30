@@ -42,12 +42,8 @@ def _body(ad, ek, kind, kardes, extra_h2, bslug="osmangazi"):
 <li><strong>Kurumsal e-posta:</strong> Alan adınıza bağlı e-posta adresi kurulumunda yardımcı oluyoruz.</li>
 </ul>
 {extra_h2}
-<h2>{ad} için hizmetlerimiz</h2>
-<ul>
-{kat}</ul>
-<h2>Yakın bölgeler</h2>
-<ul>
-{kardes}</ul>
+<h2>Diğer bölgeler</h2>
+<p>{kardes}</p>
 <p>Tüm bölgeler için <a href="{{UP}}osmangazi-web-tasarim/">Osmangazi web tasarım</a> ve <a href="{{UP}}bursa-web-tasarim/">Bursa web tasarım</a> sayfalarına bakabilirsiniz.</p>
 <h2>Nasıl başlarız?</h2>
 <ol>
@@ -63,28 +59,8 @@ REL_YEREL = [("bursa-web-tasarim/", "Bursa Web Tasarım", "Bursa'daki işletmele
              ("web-sitesi-fiyatlari/", "Web Sitesi Fiyatları", "Kaç TL'ye, neye göre değişir?"),
              ("seo-hizmeti/", "SEO Hizmeti", "Google'da görünürlük çalışması.")]
 
-for s, ad, ek in MAHALLELER:
-    extra = ""
-    if s == "hamitler":
-        extra = f'<h2>Ofisimiz Hamitler\'de</h2>\n<p>Turkuaz Web Bursa, {ATOLYE} adresindedir. Yol tarifi ve harita için <a href="{{UP}}iletisim/">iletişim sayfamıza</a> bakın.</p>'
-    else:
-        extra = f'<h2>{ad} için yüz yüze görüşme</h2>\n<p>Dilerseniz Hamitler\'deki ofisimizde ({ATOLYE}) yüz yüze görüşebiliriz; telefon ve WhatsApp ile de aynı hızda ilerleriz.</p>'
-    kardes = _liste("osmangazi-", MAHALLELER, s)
-    kardes = kardes.replace('href="{UP}osmangazi-%s-web-tasarim/"' % s, '')
-    add("osmangazi-%s-web-tasarim/" % s,
-        "%s Web Tasarım | Osmangazi Bursa Web Sitesi | Turkuaz Web Bursa" % ad,
-        "%s Mahallesi, Osmangazi için web tasarım: mobil uyumlu, Google'a uygun web sitesi. Tek sayfa siteler 10.000 TL'den, en geç 2 günde teslim." % ad,
-        "%s Web Tasarım" % ad,
-        "%s bölgesindeki esnaf ve işletmeler için mobil uyumlu, hızlı ve Google'a uygun web siteleri. <strong>Tek sayfa siteler 10.000 TL'den, en geç 2 günde.</strong>" % ad,
-        _body(ad, ek, "mah", kardes, extra),
-        faq=[("%s'de web sitesi yaptırmak ne kadar?" % ad, "Tek sayfa web siteleri 10.000 TL'den başlar. Çok sayfalı kurumsal siteler kapsama göre teklifle yapılır."),
-             ("%s'deki işletmem Google'da çıkar mı?" % ad, "Siteyi Google'a uygun hazırlarız; ancak sıralamayı Google belirler, kesin söz vermeyiz. Yerel görünürlük için SEO ve Google İşletme Profili önerilir."),
-             ("%s bölgesinde yüz yüze görüşebilir miyiz?" % ad, "Evet. Ofisimiz Osmangazi, Hamitler'dedir; telefon ve WhatsApp ile de görüşebiliriz.")],
-        eyebrow="Osmangazi • %s • Web Tasarım" % ad,
-        related=REL_YEREL)
-
 for s, ad, ek in ILCELER:
-    kardes = _liste("", ILCELER, s)
+    kardes = ", ".join(a2 for s2, a2, *_ in ILCELER if s2 != s) + ", Osmangazi"
     add("%s-web-tasarim/" % s,
         "%s Web Tasarım | Bursa Web Sitesi | Turkuaz Web Bursa" % ad,
         "%s, Bursa için web tasarım: esnaf ve işletmelere mobil uyumlu, Google'a uygun site. Tek sayfa siteler 10.000 TL'den, en geç 2 günde teslim." % ad,
@@ -98,7 +74,7 @@ for s, ad, ek in ILCELER:
         related=REL_YEREL)
 
 # Osmangazi merkez sayfasi
-liste_m = "".join('<li><a href="{UP}osmangazi-%s-web-tasarim/">%s web tasarım</a></li>\n' % (s, a) for s, a, _ in MAHALLELER)
+liste_m = "".join('<li><strong>%s:</strong> %s</li>\n' % (a, e) for s, a, e in MAHALLELER)
 liste_i = "".join('<li><a href="{UP}%s-web-tasarim/">%s web tasarım</a></li>\n' % (s, a) for s, a, _ in ILCELER)
 add("osmangazi-web-tasarim/",
     "Osmangazi Web Tasarım | Mahalleler | Turkuaz Web Bursa",
@@ -109,7 +85,7 @@ add("osmangazi-web-tasarim/",
 <h2>Osmangazi'de web tasarım</h2>
 <p>Turkuaz Web Bursa, Osmangazi'de Hamitler Mahallesi'nde ({ATOLYE}) hizmet veren bir web tasarım firmasıdır. Osmangazi'deki esnaf, atölye ve işletmeler için sade, hızlı ve anlaşılır web siteleri hazırlıyoruz.</p>
 <h2>Mahalleler</h2>
-<p>Aşağıdaki mahallelerdeki işletmeler için ayrı sayfalarımız var:</p>
+<p>Osmangazi'de şu mahallelerdeki işletmelere hizmet veriyoruz (Hamitler, Güneştepe, Hürriyet, Emek, Dereçavuşköy, Yiğitali, Mürseller, İsmetiye, Yunuseli):</p>
 <ul>
 {liste_m}</ul>
 <h2>Bursa'nın diğer ilçeleri</h2>
@@ -121,7 +97,7 @@ add("osmangazi-web-tasarim/",
 <li><a href="{{UP}}tek-sayfa-web-sitesi/">Tek sayfa web sitesi</a>: 10.000 TL'den, en geç 2 günde.</li>
 <li><a href="{{UP}}kurumsal-web-sitesi/">Kurumsal web sitesi</a>: Kapsama göre teklifle.</li>
 <li><a href="{{UP}}seo-hizmeti/">SEO ve yerel SEO</a>: Google'da görünürlük çalışması.</li>
-<li><a href="{{UP}}osmangazi-esnaf-web-sitesi/">Osmangazi esnaf web sitesi</a>, <a href="{{UP}}osmangazi-kurumsal-web-sitesi/">kurumsal web sitesi</a>, <a href="{{UP}}osmangazi-seo-hizmeti/">SEO hizmeti</a>, <a href="{{UP}}osmangazi-ozel-yazilim/">özel yazılım</a></li>
+
 <li><a href="{{UP}}bursa-ozel-yazilim/">Özel yazılım</a>: Mobil, web ve cihaz yazılımı.</li>
 </ul>
 <h2>Ofisimiz</h2>
