@@ -177,8 +177,8 @@ h2{font-size:clamp(1.5rem,3.6vw,2.3rem);margin:8px 0 12px}.lead{color:var(--mute
 /* ===== Uludağ Gündoğumu teması ===== */
 :root{--u-land:#0a2f36;--u-land2:#06242a;--u-sun:#ffb36b;--u-card:rgba(255,255,255,.07);--u-cb:rgba(255,255,255,.15);--u-mut:#a9d2d6}
 /* yüzen düğmeler: WhatsApp aynı yer ve renk; arama düğmesi Telefon uygulaması simgesi gibi */
-.float-call{background:#fff;border:0;border-radius:20px;box-shadow:0 6px 25px rgba(6,43,49,.45)}
-.float-call svg{fill:#2a7df0;width:30px;height:30px}
+.float-call{background:#fff;border:4px solid #fff;border-radius:50%;box-shadow:0 6px 25px rgba(6,43,49,.45)}
+.float-call svg{fill:#1f7ae0;width:32px;height:32px}
 /* alt sayfa başlıkları: gökyüzü + dağ */
 .page-hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#04222b 0%,#0a4f5a 62%,#c97a4c 100%);padding-bottom:96px}
 .page-hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 80' preserveAspectRatio='none'%3E%3Cpath d='M0 55 L120 30 L210 46 L330 8 L420 40 L520 0 L610 34 L700 12 L820 44 L930 20 L1050 42 L1200 24 L1200 80 L0 80Z' fill='%230f6b73'/%3E%3Cpath d='M0 70 L140 50 L260 66 L400 40 L520 64 L660 34 L780 62 L930 42 L1060 64 L1200 48 L1200 80 L0 80Z' fill='%23ffffff'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;pointer-events:none}
