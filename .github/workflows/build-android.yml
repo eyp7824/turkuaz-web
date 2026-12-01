@@ -1,0 +1,54 @@
+name: Build Turkuaz Web Bursa APK
+on:
+  push:
+    branches: [ccr-b22f5ea6-s8chyr]
+    paths:
+      - 'apps/android/**'
+      - '.github/workflows/build-android.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+      - name: Build Android APK
+        working-directory: apps/android
+        run: gradle :app:assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Turkuaz-Web-Bursa-Android-DEBUG
+          path: apps/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+      - name: Check whether stable Android signing is configured
+        id: signing
+        shell: bash
+        env:
+          SIGNING_SEED: ${{ secrets.ANDROID_SIGNING_SEED }}
+        run: |
+          if [ ${#SIGNING_SEED} -ge 32 ]; then echo 'ready=true' >> "$GITHUB_OUTPUT"; else echo 'ready=false' >> "$GITHUB_OUTPUT"; fi
+      - name: Generate stable signing identity
+        if: steps.signing.outputs.ready == 'true'
+        env:
+          ANDROID_SIGNING_SEED: ${{ secrets.ANDROID_SIGNING_SEED }}
+        run: |
+          python -m pip install 'cryptography>=46,<47'
+          python apps/android/tools/generate_release_signing.py
+      - name: Build signed release APK
+        if: steps.signing.outputs.ready == 'true'
+        working-directory: apps/android
+        run: gradle :app:assembleRelease --no-daemon
+      - uses: actions/upload-artifact@v4
+        if: steps.signing.outputs.ready == 'true'
+        with:
+          name: Turkuaz-Web-Bursa-Android-SIGNED
+          path: apps/android/app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error

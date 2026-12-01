@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>Turkuaz Web Bursa · İstatistik</title>
+<link rel="icon" href="/favicon-32.png">
+<style>
+:root{--bg:#071a30;--card:#0f2a4a;--line:#1f4a7a;--tx:#eaf3ff;--mu:#9db6d3;--ac:#1f7ae0;--ok:#25d366}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,sans-serif;padding:max(12px,env(safe-area-inset-top)) 12px 40px}
+h1{font-size:19px;margin:6px 0 2px}h2{font-size:15px;margin:0 0 8px;color:var(--mu)}p{margin:4px 0;color:var(--mu);font-size:13px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.n{font-size:30px;font-weight:800;line-height:1.1}.l{font-size:12px;color:var(--mu)}.wa .n{color:var(--ok)}
+.live-data-row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid #1a3d66;font-size:13px}.live-data-row span{overflow-wrap:anywhere}
+input{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:#06162a;color:var(--tx);margin:4px 0 8px;font-size:14px}
+button{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:11px 14px;font-weight:700;font-size:14px;margin:4px 6px 4px 0}
+.hidden{display:none}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.row3 .n{font-size:22px}
+</style></head><body>
+<h1>Turkuaz Web Bursa · İstatistik</h1><p id="visitTodayStatus">Analitik bağlantısı bekleniyor</p>
+<div class="g">
+<div class="c"><div class="n" id="visitToday">—</div><div class="l">Bugün ziyaret</div></div>
+<div class="c"><div class="n" id="onlineNow">—</div><div class="l">Şu an sitede</div></div>
+<div class="c"><div class="n" id="weeklyVisits">—</div><div class="l">Son 7 gün</div></div>
+<div class="c"><div class="n" id="avgDuration">—</div><div class="l">Ort. kalış süresi</div></div>
+</div>
+<div class="c" id="contactStats"><h2>WhatsApp ve telefon tıklamaları</h2>
+<div class="row3"><div></div><div class="l">Bugün</div><div class="l">7 gün</div></div>
+<div class="row3 wa"><div class="l">WhatsApp</div><div><div class="n" id="clickWhatsapptoday">0</div></div><div><div class="n" id="clickWhatsappweek">0</div></div></div>
+<div class="row3"><div class="l">Telefon</div><div><div class="n" id="clickPhonetoday">0</div></div><div><div class="n" id="clickPhoneweek">0</div></div></div>
+<p>Aylık: WhatsApp <b id="clickWhatsappmonth">0</b> · Telefon <b id="clickPhonemonth">0</b></p>
+<p id="contactStatsMessage"></p><div id="contactPageTable"></div></div>
+<div id="visitorTables" class="hidden"><div class="c" style="margin-top:10px"><h2>Şehirler</h2><p id="visitCity" class="hidden"></p><p id="visitCityStatus"></p><div id="cityTable"></div></div>
+<div class="c" style="margin-top:10px"><h2>Sayfalar</h2><div id="pageTable"></div></div>
+<div class="c" style="margin-top:10px"><h2>Son ziyaretler</h2><div id="recentTable"></div></div></div>
+<div class="c" style="margin-top:10px"><h2>Bağlantı ve bildirim</h2>
+<p id="analyticsConnection"></p><p id="analyticsMessage" class="hidden"></p>
+<input id="analyticsWorker" placeholder="Sunucu adresi" autocomplete="off">
+<input id="analyticsKey" type="password" placeholder="Yönetici anahtarı (ADMIN_KEY)" autocomplete="off">
+<label class="hidden"><input type="checkbox" id="rememberAnalytics" checked> Beni hatırla</label>
+<button id="analyticsConnect">Bağlan</button><button id="analyticsNotify">Bildirimleri aç</button>
+<p><b id="notifyStatus">Bağlı değil</b> · <span id="notifyDesc"></span></p></div>
+<script src="/assets/remember-auth.js"></script><script src="/assets/analytics-admin.js"></script>
+</body></html>

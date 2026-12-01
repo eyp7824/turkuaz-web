@@ -111,6 +111,7 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 {footer_html(up)}
 {floats}
 {MENU_JS}
+<script src="/analitik.js" defer></script>
 </body>
 </html>
 '''

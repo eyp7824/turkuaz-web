@@ -235,6 +235,7 @@ function upd(){{var t=msg();wa.href='https://wa.me/905423954447?text='+encodeURI
 ['input','change'].forEach(function(e){{document.getElementById('xform').addEventListener(e,upd)}});upd();
 document.getElementById('xform').addEventListener('submit',function(e){{e.preventDefault()}})}})();
 </script>
+<script src="/analitik.js" defer></script>
 </body>
 </html>
 '''
