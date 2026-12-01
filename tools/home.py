@@ -9,7 +9,7 @@ head = src[:src.index("</head>")]
 floats = re.search(r'(<a class="float-btn float-call".*?</a>\s*<a class="float-btn float-wa".*?</a>)', src, re.S).group(1)
 
 STYLE_VER = True
-head = re.sub(r'href="style\.css(\?v=\w+)?"', 'href="style.css?v=c91d7e05"', head)
+head = re.sub(r'href="style\.css(\?v=\w+)?"', 'href="style.css?v=d3a41f62"', head)
 
 # head: yeni başlık/açıklama
 head = head.replace('<link rel="icon" href="favicon.svg" type="image/svg+xml">','<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">') if 'apple-touch-icon' not in head else head

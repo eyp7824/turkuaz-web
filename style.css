@@ -220,7 +220,7 @@ body.home .eyebrow{color:#06ddd8}
 .x-r.me{background:linear-gradient(135deg,#e5fdfc,#eef6ff);box-shadow:0 0 0 2px #06ddd8}
 .x-badge{display:inline-block;background:#06ddd8;color:#032029;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:99px;margin-left:6px;font-style:normal;vertical-align:middle}
 .x-stars{color:#f5b301;letter-spacing:2px;font-size:13px}
-.x-ex{font-size:11px;color:#8196a0;text-align:right;margin-top:8px}
+.x-ex{font-size:11px;color:#5a6f79;text-align:right;margin-top:8px}
 .x-fc{position:absolute;background:#06ddd8;color:#032029;font-size:12px;font-weight:800;border-radius:14px;padding:9px 13px;box-shadow:0 10px 24px rgba(0,0,0,.25);animation:xbob 4.5s ease-in-out infinite}
 .x-fc.f1{left:-14px;top:-18px}.x-fc.f2{right:-10px;bottom:34px;animation-delay:-2s;background:#25d366;color:#04230f}
 @keyframes xbob{50%{transform:translateY(-9px)}}

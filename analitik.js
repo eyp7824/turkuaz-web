@@ -81,7 +81,7 @@
  const msg=document.createElement('div');msg.textContent='İzin verirseniz site ziyaretlerini, WhatsApp/telefon/e-posta bağlantısı tıklamalarını ve yaklaşık şehir/ülke bilgisini takma kimlikli istatistik olarak ölçeriz. Mesaj içerikleri veya telefon görüşmeleri izlenmez.';bar.appendChild(msg);
  const buttons=document.createElement('div');buttons.style.cssText='display:flex;gap:8px;margin-top:8px;flex-wrap:wrap';
  for(const [label,value] of [['Kabul Et','yes'],['Reddet','no']]){
-  const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='cursor:pointer;padding:7px 13px;border-radius:9px;border:0;min-height:36px;background:'+(value==='yes'?'#1f7ae0':'#42606c')+';color:'+(value==='yes'?'#fff':'white')+';font-weight:bold';
+  const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='cursor:pointer;padding:7px 13px;border-radius:9px;border:0;min-height:36px;background:'+(value==='yes'?'#1a63c0':'#42606c')+';color:'+(value==='yes'?'#fff':'white')+';font-weight:bold';
   b.onclick=()=>{localStorage.setItem(key,value);bar.remove();if(value==='yes')start()};
   buttons.appendChild(b);
  }

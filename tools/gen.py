@@ -85,7 +85,7 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 <meta property="og:image" content="{BASE}og-uludag.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#071d2b">
-<link rel="stylesheet" href="{up}style.css?v=c91d7e05">
+<link rel="stylesheet" href="{up}style.css?v=d3a41f62">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
