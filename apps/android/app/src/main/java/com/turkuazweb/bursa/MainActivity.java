@@ -110,7 +110,7 @@ public class MainActivity extends Activity {
         browser.getSettings().setDomStorageEnabled(true);
         browser.getSettings().setUseWideViewPort(true);
         browser.getSettings().setLoadWithOverviewMode(false);
-        browser.getSettings().setTextZoom(100);
+        browser.getSettings().setTextZoom(115);
         browser.getSettings().setSupportZoom(false);
         browser.getSettings().setBuiltInZoomControls(false);
         browser.getSettings().setDisplayZoomControls(false);
