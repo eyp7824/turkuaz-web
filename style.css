@@ -173,3 +173,98 @@ h2{font-size:clamp(1.5rem,3.6vw,2.3rem);margin:8px 0 12px}.lead{color:var(--mute
 .prose .loc{max-width:none;margin:28px 0}.prose .loc-text{background:#f2f8f9;border:1px solid #d6e6e9;color:#0b2a35}.prose .loc-text address{color:#0b2a35}
 @media(max-width:760px){.loc{grid-template-columns:1fr}.loc-map,.loc-map iframe{min-height:240px}}
 .prose .loc-text .btn,.prose .loc-text .btn:visited{color:#06222c;text-decoration:none}
+
+/* ===== Uludağ Gündoğumu teması ===== */
+:root{--u-land:#0a2f36;--u-land2:#06242a;--u-sun:#ffb36b;--u-card:rgba(255,255,255,.07);--u-cb:rgba(255,255,255,.15);--u-mut:#a9d2d6}
+/* yüzen düğmeler: WhatsApp aynı yer ve renk; arama düğmesi Telefon uygulaması simgesi gibi */
+.float-call{background:#fff;border:0;border-radius:20px;box-shadow:0 6px 25px rgba(6,43,49,.45)}
+.float-call svg{fill:#2a7df0;width:30px;height:30px}
+/* alt sayfa başlıkları: gökyüzü + dağ */
+.page-hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#04222b 0%,#0a4f5a 62%,#c97a4c 100%);padding-bottom:96px}
+.page-hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 80' preserveAspectRatio='none'%3E%3Cpath d='M0 55 L120 30 L210 46 L330 8 L420 40 L520 0 L610 34 L700 12 L820 44 L930 20 L1050 42 L1200 24 L1200 80 L0 80Z' fill='%230f6b73'/%3E%3Cpath d='M0 70 L140 50 L260 66 L400 40 L520 64 L660 34 L780 62 L930 42 L1060 64 L1200 48 L1200 80 L0 80Z' fill='%23ffffff'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;pointer-events:none}
+.page-hero .container{position:relative;z-index:1}
+/* ana sayfa */
+body.home{background:var(--u-land);color:#e6f6f7}
+body.home section{background:var(--u-land)}
+body.home .mist{background:var(--u-land2)}
+body.home h1,body.home h2,body.home h3{color:#fff}
+body.home .lead,body.home .head p{color:var(--u-mut)}
+body.home .eyebrow{color:#06ddd8}
+.home-hero{position:relative;overflow:hidden;padding:clamp(40px,7vw,84px) 0 clamp(110px,18vw,200px);background:linear-gradient(180deg,#04222b 0%,#0b5560 52%,#e58f58 100%)!important}
+.x-sky{position:absolute;inset:0;pointer-events:none}
+.x-stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:xtw 3s ease-in-out infinite}
+@keyframes xtw{50%{opacity:.1}}
+.x-sun{position:absolute;right:10%;bottom:14%;width:clamp(110px,20vw,220px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ffe2b5 0%,#ffb36b 45%,rgba(255,179,107,0) 70%);animation:xglow 6s ease-in-out infinite}
+@keyframes xglow{50%{transform:scale(1.12);opacity:.85}}
+.x-cloud{position:absolute;height:24px;width:140px;border-radius:99px;background:rgba(255,255,255,.2);filter:blur(6px);animation:xcl 46s linear infinite}
+.x-cloud.c1{top:14%}.x-cloud.c2{top:34%;width:100px;animation-duration:64s;animation-delay:-22s}
+@keyframes xcl{from{transform:translateX(-200px)}to{transform:translateX(115vw)}}
+.x-mtn{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(110px,18vw,230px);display:block}
+.home-hero .hero-grid{position:relative;z-index:2}
+.home-hero h1 span{background:linear-gradient(90deg,#06ddd8,#7fe9ff,#ffb36b,#06ddd8);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:xshine 6s linear infinite}
+@keyframes xshine{to{background-position:260% 0}}
+.home-hero .hero-actions .btn-primary{position:relative;overflow:hidden}
+.home-hero .hero-actions .btn-primary::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.65) 50%,transparent 70%);transform:translateX(-120%);animation:xsweep 3.4s infinite}
+@keyframes xsweep{to{transform:translateX(120%)}}
+/* google arama kartı */
+.x-gsv{align-items:center}
+.x-gs{position:relative;width:min(470px,100%);background:#fff;color:#1b2a33;border-radius:22px;padding:16px;box-shadow:0 30px 70px rgba(0,0,0,.4);transform:rotate(1.2deg);animation:xfl 7s ease-in-out infinite}
+@keyframes xfl{50%{transform:rotate(-.4deg) translateY(-12px)}}
+.x-bar{display:flex;align-items:center;gap:10px;border:1.5px solid #dfe5e8;border-radius:999px;padding:11px 16px;font-size:15px;min-height:46px}
+.x-bar svg{flex:none}.x-q{flex:1;min-width:0;white-space:nowrap;overflow:hidden}.x-q::after{content:"|";color:#06b8b4;animation:xbl 1s steps(1) infinite}
+@keyframes xbl{50%{opacity:0}}
+.x-tabs{display:flex;gap:16px;font-size:12px;font-weight:600;color:#60737c;padding:12px 6px 6px}.x-tabs b{color:#0c7e82;border-bottom:2px solid #0c7e82;padding-bottom:4px}
+.x-res{display:grid;gap:10px;margin-top:6px}
+.x-r{padding:12px;border-radius:14px;background:#f6f9fa}
+.x-r small{color:#58707a;font-size:11.5px}.x-r b{display:block;color:#1a4fb3;font-size:15px;margin:2px 0;font-weight:600}.x-r p{margin:0;font-size:12.5px;color:#55666e}
+.x-r.me{background:linear-gradient(135deg,#e5fdfc,#eef6ff);box-shadow:0 0 0 2px #06ddd8}
+.x-badge{display:inline-block;background:#06ddd8;color:#032029;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:99px;margin-left:6px;font-style:normal;vertical-align:middle}
+.x-stars{color:#f5b301;letter-spacing:2px;font-size:13px}
+.x-ex{font-size:11px;color:#8196a0;text-align:right;margin-top:8px}
+.x-fc{position:absolute;background:#06ddd8;color:#032029;font-size:12px;font-weight:800;border-radius:14px;padding:9px 13px;box-shadow:0 10px 24px rgba(0,0,0,.25);animation:xbob 4.5s ease-in-out infinite}
+.x-fc.f1{left:-14px;top:-18px}.x-fc.f2{right:-10px;bottom:34px;animation-delay:-2s;background:#25d366;color:#04230f}
+@keyframes xbob{50%{transform:translateY(-9px)}}
+/* şerit */
+.x-mq{overflow:hidden;white-space:nowrap;background:var(--u-land2);border-block:1px solid var(--u-cb)}
+.x-mq div{display:inline-block;padding:14px 0;font-weight:800;font-size:clamp(1rem,2.4vw,1.3rem);color:#e6f6f7;animation:xmq 30s linear infinite}
+.x-mq span{margin:0 20px}.x-mq span::after{content:"✦";margin-left:40px;color:var(--u-sun)}
+@keyframes xmq{to{transform:translateX(-50%)}}
+/* ana sayfa bölümleri koyu cam */
+body.home .stats{background:var(--u-land);border-bottom:1px solid var(--u-cb)}
+body.home .stat b{color:#06ddd8}body.home .stat span{color:var(--u-mut)}
+body.home .vs-card{border-color:var(--u-cb)}
+body.home .vs-card.bad{background:rgba(255,99,80,.1);border-color:rgba(255,99,80,.3)}body.home .vs-card.bad h3{color:#ff9d8f}body.home .vs-card.bad li{color:#f0d3cf}
+body.home .vs-card.good{background:rgba(6,221,216,.1);border-color:rgba(6,221,216,.35);box-shadow:none}body.home .vs-card.good h3{color:#06ddd8}body.home .vs-card.good li{color:#d9f5f4}
+body.home .svc{background:var(--u-card);border-color:var(--u-cb)}
+body.home .svc:hover{border-color:#06ddd8;box-shadow:0 18px 42px rgba(0,0,0,.35)}
+body.home .svc p{color:var(--u-mut)}body.home .svc span{color:var(--u-sun)}
+body.home .mock{border-color:var(--u-cb);box-shadow:0 18px 42px rgba(0,0,0,.4)}
+body.home .plan2{background:var(--u-card);border-color:var(--u-cb);box-shadow:none}
+body.home .plan2.hot{border-color:#06ddd8}
+body.home .amt{color:#06ddd8}body.home .amt small{color:var(--u-mut)}body.home .plan2 li{color:#d6eff1}body.home .plan2 li svg{color:#06ddd8}
+body.home .note{color:var(--u-mut)}body.home .note a{color:#7fe9ff}
+body.home .timeline b{box-shadow:0 0 0 6px var(--u-land);background:#06ddd8}
+body.home .timeline p{color:var(--u-mut)}
+body.home .faq details{background:var(--u-card);border-color:var(--u-cb)}
+body.home .faq summary{color:#fff}body.home .faq p{color:var(--u-mut)}
+body.home .ref-badge{border:1px solid var(--u-cb)}
+body.home .grid4.links .svc h3{color:#fff}
+/* hızlı teklif */
+.x-wz{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center;padding:clamp(20px,4vw,38px);border-radius:28px;background:linear-gradient(135deg,var(--u-card),transparent);border:1px solid var(--u-cb)}
+.x-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.x-chip{appearance:none;border:1.5px solid var(--u-cb);background:var(--u-card);color:#e6f6f7;padding:10px 16px;border-radius:999px;font:600 14px system-ui,sans-serif;cursor:pointer;min-height:44px;transition:transform .2s}
+.x-chip:hover{transform:translateY(-2px)}.x-chip[aria-pressed="true"]{background:#06ddd8;color:#032029;border-color:#06ddd8}
+.x-msg{background:#fff;color:#16242c;border-radius:20px;padding:16px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.x-msg::before{content:"WhatsApp mesajın";display:block;font-size:11.5px;font-weight:700;color:#128c4a;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.x-bub{background:#dcf8c6;border-radius:14px 14px 4px 14px;padding:12px 14px;font-size:14.5px;line-height:1.5}
+.x-msg .btn{margin-top:14px;width:100%;justify-content:center;background:#25d366;color:#04230f}
+/* son çağrı: gündoğumu */
+body.home .cta{background:linear-gradient(135deg,#ff9d5c,#ffcf8a);color:#2a1203}
+body.home .cta h2{color:#2a1203}body.home .cta p{color:#5a3414}body.home .cta .eyebrow{color:#7a3a08}
+body.home .cta .btn-outline{border-color:#2a1203;color:#2a1203}
+body.home .cta .btn-primary{background:#2a1203;color:#fff}
+body.home .cta .loc-text{background:rgba(255,255,255,.6);border-color:rgba(0,0,0,.12);color:#2a1203}
+body.home .cta .loc-text h3,body.home .cta .loc-text address{color:#2a1203}
+@media(max-width:860px){.x-wz{grid-template-columns:1fr}.x-gs{transform:none;animation:xfl2 7s ease-in-out infinite;margin-top:18px}@keyframes xfl2{50%{transform:translateY(-8px)}}.x-fc.f1{left:-4px}.x-fc.f2{right:-2px}}
+@media(prefers-reduced-motion:reduce){.x-stars i,.x-sun,.x-cloud,.x-gs,.x-fc,.x-mq div,.home-hero h1 span,.home-hero .hero-actions .btn-primary::after{animation:none!important}}
+.x-gsv .fbadge{display:none}
