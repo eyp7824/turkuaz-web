@@ -17,6 +17,8 @@ head = re.sub(r"<title>.*?</title>",
               "<title>Web Tasarım ve Web Sitesi Yaptırma | Turkuaz Web Bursa</title>", head, flags=re.S)
 head = re.sub(r'<meta name="description" content="[^"]*">',
               '<meta name="description" content="Web tasarım ve web sitesi yaptırma: esnaf ve işletmeler için mobil uyumlu, Google\'a uygun siteler. Tek sayfa site 10.000 TL\'den, 2 günde teslim.">', head)
+if 'og:site_name' not in head:
+    head = head.replace('<meta property="og:type"','<meta property="og:site_name" content="Turkuaz Web Bursa">\n<meta property="og:locale" content="tr_TR">\n<meta property="og:type"',1)
 if 'og:image' not in head:
     head = head.replace('<meta name="theme-color"', '<meta property="og:image" content="https://turkuazwebbursa.com/og-uludag.png">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="theme-color"',1)
 head = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Web Tasarım ve Web Sitesi Yaptırma | Turkuaz Web Bursa">', head)
@@ -29,11 +31,12 @@ ORG = {"@context": "https://schema.org", "@graph": [
    "url": "https://turkuazwebbursa.com/", "logo": "https://turkuazwebbursa.com/logo-512.png",
    "image": "https://turkuazwebbursa.com/og-uludag.png", "telephone": "+905423954447", "email": "bilgi@turkuazwebbursa.com",
    "address": {"@type": "PostalAddress", "streetAddress": "Hamitler Mahallesi, Bostancı Caddesi No:5F", "addressLocality": "Osmangazi", "addressRegion": "Bursa", "postalCode": "16160", "addressCountry": "TR"},
-   "areaServed": {"@type": "Country", "name": "Türkiye"},
+   "areaServed": [{"@type": "City", "name": "Bursa"}, {"@type": "Country", "name": "Türkiye"}],
+   "contactPoint": {"@type": "ContactPoint", "telephone": "+905423954447", "contactType": "customer service", "availableLanguage": "Turkish"},
    "description": "Esnaf ve işletmeler için web tasarım ve SEO hizmeti"},
   {"@type": "WebSite", "@id": "https://turkuazwebbursa.com/#site", "url": "https://turkuazwebbursa.com/",
    "name": "Turkuaz Web Bursa", "inLanguage": "tr", "publisher": {"@id": "https://turkuazwebbursa.com/#org"}}]}
-head = re.sub(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"ProfessionalService".*?</script>\n?',
+head = re.sub(r'<script type="application/ld\+json">(?:(?!</script>).)*?ProfessionalService(?:(?!</script>).)*</script>\n?',
               lambda m: '<script type="application/ld+json">' + json.dumps(ORG, ensure_ascii=False) + '</script>\n', head, flags=re.S)
 
 WA = ("https://wa.me/905423954447?text=Merhaba%20Turkuaz%20Web%20Bursa%2C%20i%C5%9Fletmem%20i%C3%A7in%20web%20sitesi%20"

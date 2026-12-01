@@ -78,6 +78,8 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
+<meta property="og:site_name" content="Turkuaz Web Bursa">
+<meta property="og:locale" content="tr_TR">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{BASE}og-uludag.png">
@@ -131,8 +133,8 @@ exec(open(os.path.join(HERE, "content5.py"), encoding="utf-8").read())
 urls = [""] + [p for p in PAGES]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in urls:
-    sm.append("<url><loc>%s%s</loc><lastmod>2026-11-29</lastmod></url>" % (BASE, u))
+    sm.append("<url><loc>%s%s</loc><lastmod>2026-12-01</lastmod></url>" % (BASE, u))
 sm.append("</urlset>")
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm) + "\n")
-open(os.path.join(ROOT, "robots.txt"), "w").write("User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % BASE)
+open(os.path.join(ROOT, "robots.txt"), "w").write("User-agent: *\nAllow: /\nDisallow: /yonetim/\n\nSitemap: %ssitemap.xml\n" % BASE)
 print("pages:", len(PAGES))
