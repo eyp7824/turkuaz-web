@@ -281,3 +281,9 @@ body.home .cta .loc-text h3,body.home .cta .loc-text address{color:#2a1203}
 .x-fn{margin:14px 0 0;color:var(--u-mut);font-size:.85rem}
 @media(max-width:640px){.x-grid{grid-template-columns:1fr}.x-fa .btn{width:100%;justify-content:center}}
 .x-yz .svc{padding-top:48px}.x-new{top:14px;left:26px;right:auto}
+
+/* Örnek tasarımlar: kaydırmalı zengin kart şeridi */
+.mocks{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 22px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.mocks .mock{flex:0 0 min(270px,78vw);scroll-snap-align:start}
+.mk-e{float:right;font-size:2rem;line-height:1;margin:-4px 0 0 8px}
+.mocks::after{content:"";flex:0 0 4px}

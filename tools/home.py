@@ -9,7 +9,7 @@ head = src[:src.index("</head>")]
 floats = re.search(r'(<a class="float-btn float-call".*?</a>\s*<a class="float-btn float-wa".*?</a>)', src, re.S).group(1)
 
 STYLE_VER = True
-head = re.sub(r'href="style\.css(\?v=\w+)?"', 'href="style.css?v=ba42b344"', head)
+head = re.sub(r'href="style\.css(\?v=\w+)?"', 'href="style.css?v=c91d7e05"', head)
 
 # head: yeni başlık/açıklama
 head = head.replace('<link rel="icon" href="favicon.svg" type="image/svg+xml">','<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">') if 'apple-touch-icon' not in head else head
@@ -57,6 +57,11 @@ def mock(cls, name, tag, title):
 <div class="mock-hero"><small>{tag}</small><b>{title}</b><div class="mock-btns"><em>Hemen Ara</em><em class="wa">WhatsApp</em></div></div>
 <div class="mock-lines"><u></u><u></u><u class="s"></u></div><figcaption>Örnek tasarım • {name}</figcaption></figure>'''
 
+def mock2(name, tag, title, a, b, emo):
+    return f'''<figure class="mock reveal" style="--a:{a};--b:{b}"><div class="mock-bar"><i></i><i></i><i></i><span>{name}</span></div>
+<div class="mock-hero"><span class="mk-e" aria-hidden="true">{emo}</span><small>{tag}</small><b>{title}</b><div class="mock-btns"><em>Hemen Ara</em><em class="wa">WhatsApp</em></div></div>
+<div class="mock-lines"><u></u><u></u><u class="s"></u></div><figcaption>Örnek tasarım • {name}</figcaption></figure>'''
+
 faq = [
  ("Web sitesi yaptırmak ne kadar?", "Turkuaz Web Bursa'da tek sayfa web siteleri 10.000 TL'den başlar ve en geç 2 günde teslim edilir. Çok sayfalı kurumsal siteler kapsama göre teklifle yapılır."),
  ("Web sitesi ne kadar sürede hazır olur?", "Tek sayfa siteleri en geç 2 gün içinde teslim ederiz. Kurumsal sitelerin süresini kapsama göre teklifte net olarak yazarız."),
@@ -96,7 +101,7 @@ body = f'''</head>
 <div class="fbadge b2">{ICON["mobile"]}<span><b>%100</b>mobil uyumlu</span></div>
 </div></div><svg class="x-mtn" viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 170 L120 118 L210 150 L330 60 L420 130 L520 20 L610 110 L700 60 L820 140 L930 80 L1050 135 L1200 90 L1200 260 L0 260Z" fill="#0f6b73" opacity=".92"/><path d="M520 20 L560 58 L536 54 L520 70 L504 52 L478 58Z" fill="#e9fbfb"/><path d="M330 60 L362 90 L342 86 L330 100 L316 86 L298 90Z" fill="#e9fbfb" opacity=".85"/><path d="M0 205 L140 160 L260 195 L400 135 L520 185 L660 125 L780 180 L930 135 L1060 185 L1200 150 L1200 260 L0 260Z" fill="#0a4a54"/><g fill="#0a2f36"><path d="M0 232 H1200 V260 H0Z"/><rect x="40" y="214" width="26" height="22"/><rect x="72" y="204" width="18" height="32"/><rect x="170" y="210" width="30" height="26"/><rect x="360" y="206" width="22" height="30"/><rect x="388" y="216" width="26" height="20"/><path d="M560 236 V214 Q560 192 586 192 Q612 192 612 214 V236Z"/><rect x="548" y="184" width="6" height="52"/><rect x="618" y="184" width="6" height="52"/><path d="M548 184 L551 174 L554 184Z M618 184 L621 174 L624 184Z"/><rect x="700" y="212" width="28" height="24"/><rect x="734" y="204" width="18" height="32"/><rect x="900" y="210" width="26" height="26"/><rect x="1020" y="216" width="34" height="20"/><rect x="1140" y="206" width="22" height="30"/></g></svg></section>
 
-<div class="x-mq" aria-hidden="true"><div><span>Kuaför</span><span>Tamirci</span><span>Oto yıkama</span><span>Restoran</span><span>Avukat</span><span>Klinik</span><span>Emlak</span><span>Atölye</span><span>Nakliyat</span><span>Kurs merkezi</span><span>Kuaför</span><span>Tamirci</span><span>Oto yıkama</span><span>Restoran</span><span>Avukat</span><span>Klinik</span><span>Emlak</span><span>Atölye</span><span>Nakliyat</span><span>Kurs merkezi</span></div></div>
+<div class="x-mq" aria-hidden="true"><div><span>Kuaför</span><span>Tamirci</span><span>Oto yıkama</span><span>Restoran</span><span>Kafe</span><span>Pastane / Fırın</span><span>Avukat</span><span>Klinik</span><span>Emlak</span><span>Elektrikçi</span><span>Su tesisatçısı</span><span>İnşaat</span><span>Oto galeri</span><span>Tekstil</span><span>Terzi</span><span>Kargo / Kurye</span><span>Telefon tamircisi</span><span>Atölye</span><span>Nakliyat</span><span>Kurs merkezi</span><span>Kuaför</span><span>Tamirci</span><span>Oto yıkama</span><span>Restoran</span><span>Kafe</span><span>Pastane / Fırın</span><span>Avukat</span><span>Klinik</span><span>Emlak</span><span>Elektrikçi</span><span>Su tesisatçısı</span><span>İnşaat</span><span>Oto galeri</span><span>Tekstil</span><span>Terzi</span><span>Kargo / Kurye</span><span>Telefon tamircisi</span><span>Atölye</span><span>Nakliyat</span><span>Kurs merkezi</span></div></div>
 
 <section class="stats"><div class="container stats-grid">
 <div class="stat reveal"><b>10.000 TL'den</b><span>tek sayfa web sitesi</span></div>
@@ -114,21 +119,32 @@ body = f'''</head>
 </div></div></section>
 
 <section id="hizmetler" class="mist"><div class="container">
-<div class="head center reveal"><span class="eyebrow">Hizmetlerimiz</span><h2>Web siteniz ve Google'da görünürlüğünüz tek yerde</h2></div>
+<div class="head center reveal"><span class="eyebrow">Turkuaz Web Hizmetleri</span><h2>Turkuaz Web ile web siteniz ve Google'da görünürlüğünüz tek yerde</h2></div>
 <div class="grid4">
-<a class="svc reveal" href="web-tasarim/"><div class="ic">{ICON["monitor"]}</div><h3>Web Tasarım</h3><p>Mobil uyumlu, hızlı ve işletmenize özel web siteleri.</p><span>Detaylar →</span></a>
-<a class="svc reveal" href="seo-hizmeti/"><div class="ic">{ICON["search"]}</div><h3>SEO Hizmeti</h3><p>Sitenizin Google'da daha görünür olması için çalışma.</p><span>Detaylar →</span></a>
-<a class="svc reveal" href="rehber/google-isletme-profili-nasil-acilir/"><div class="ic">{ICON["pin"]}</div><h3>Google İşletme Profili</h3><p>Haritada ve yerel aramalarda görünmeniz için kurulum.</p><span>Detaylar →</span></a>
-<a class="svc reveal" href="esnaf-web-sitesi/"><div class="ic">{ICON["wrench"]}</div><h3>Esnaf Web Sitesi</h3><p>Usta, kuaför, tamirci, restoran için sade ve etkili site.</p><span>Detaylar →</span></a>
+<a class="svc reveal" href="web-tasarim/"><div class="ic">{ICON["monitor"]}</div><h3>Web Tasarım Hizmeti</h3><p>Turkuaz Web ile mobil uyumlu, hızlı ve işletmenize özel web siteleri.</p><span>Detaylar →</span></a>
+<a class="svc reveal" href="seo-hizmeti/"><div class="ic">{ICON["search"]}</div><h3>SEO Hizmeti</h3><p>Turkuaz Web SEO hizmetiyle sitenizin Google'da daha görünür olması için çalışma.</p><span>Detaylar →</span></a>
+<a class="svc reveal" href="rehber/google-isletme-profili-nasil-acilir/"><div class="ic">{ICON["pin"]}</div><h3>Google İşletme Profili</h3><p>Turkuaz Web ile haritada ve yerel aramalarda görünmeniz için kurulum.</p><span>Detaylar →</span></a>
+<a class="svc reveal" href="esnaf-web-sitesi/"><div class="ic">{ICON["wrench"]}</div><h3>Esnaf Web Sitesi</h3><p>Turkuaz Web esnaf sitesi: usta, kuaför, tamirci, restoran için sade ve etkili site.</p><span>Detaylar →</span></a>
 </div></div></section>
 
 <section id="ornekler"><div class="container">
 <div class="head center reveal"><span class="eyebrow">Örnek Tasarımlar</span><h2>İşletmenize böyle bir site hazırlayabiliriz</h2>
 <p class="lead">Aşağıdakiler, tasarım tarzımızı göstermek için hazırlanmış <strong>örneklerdir</strong>; gerçek müşteri siteleri değildir.</p></div>
 <div class="mocks">
-{mock("m1","Usta Kuaför","Nilüfer • Bursa","Randevu için hemen arayın")}
-{mock("m2","Parlak Oto Yıkama","Osmangazi • Bursa","Aracınız emin ellerde")}
-{mock("m3","Lezzet Durağı","Yıldırım • Bursa","Rezervasyon için yazın")}
+{mock2('Usta Kuaför','Nilüfer • Bursa','Randevu için hemen arayın','#7b2ff7','#f107a3','💈')}
+{mock2('Parlak Oto Yıkama','Osmangazi • Bursa','Aracınız emin ellerde','#0b5ed7','#06b6d4','🚗')}
+{mock2('Lezzet Durağı','Yıldırım • Bursa','Rezervasyon için yazın','#d9480f','#f59f00','🍽️')}
+{mock2('Yıldız Elektrik','Mudanya • Bursa','Arıza ve tesisat, aynı gün servis','#f59f00','#e8590c','💡')}
+{mock2('Akım Su Tesisatı','Osmangazi • Bursa','Kaçak tespiti ve tesisat onarımı','#0891b2','#1d4ed8','🔧')}
+{mock2('Yapı Usta İnşaat','Nilüfer • Bursa','Projeden teslime güvenle','#495057','#868e96','🏗️')}
+{mock2('Güven Emlak','Osmangazi • Bursa','Satılık ve kiralık ilanlar','#0f766e','#14b8a6','🏠')}
+{mock2('Anadolu Oto Galeri','Yıldırım • Bursa','Güncel araç stoğumuzu görün','#1e3a8a','#7c3aed','🚘')}
+{mock2('Moda Tekstil','İnegöl • Bursa','Toptan ve perakende tekstil','#be185d','#f472b6','🧵')}
+{mock2('Ustam Terzi','Nilüfer • Bursa','Dikim, tadilat, ölçüye özel','#7c2d12','#c2410c','✂️')}
+{mock2('Hızlı Kargo & Kurye','Osmangazi • Bursa','Aynı gün teslimat için arayın','#15803d','#65a30d','📦')}
+{mock2('Tatlı Pastane & Fırın','Gemlik • Bursa','Taze unlu mamuller, özel sipariş','#c2410c','#f59e0b','🥐')}
+{mock2('Köşe Kafe','Nilüfer • Bursa','Kahve, tatlı ve sıcak ortam','#6d4c41','#a1887f','☕')}
+{mock2('Cep Servis','Yıldırım • Bursa','Telefon tamiri, ekran ve batarya','#1d4ed8','#0ea5e9','📱')}
 </div></div></section>
 
 <section id="paketler" class="mist"><div class="container">
@@ -186,7 +202,7 @@ body = f'''</head>
 
 <section id="hizli-teklif"><div class="container"><div class="x-wz reveal">
 <div><span class="eyebrow">Hızlı teklif</span><h2>İşletme türünü seç, mesajın hazır</h2><p class="lead">Tek dokunuşla WhatsApp'tan yazabilirsin.</p>
-<div class="x-chips" id="xchips"><button type="button" class="x-chip" aria-pressed="true">Kuaför</button><button type="button" class="x-chip" aria-pressed="false">Tamirci</button><button type="button" class="x-chip" aria-pressed="false">Oto yıkama</button><button type="button" class="x-chip" aria-pressed="false">Restoran</button><button type="button" class="x-chip" aria-pressed="false">Avukat</button><button type="button" class="x-chip" aria-pressed="false">Klinik</button><button type="button" class="x-chip" aria-pressed="false">Atölye</button></div></div>
+<div class="x-chips" id="xchips"><button type="button" class="x-chip" aria-pressed="true">Kuaför</button><button type="button" class="x-chip" aria-pressed="false">Tamirci</button><button type="button" class="x-chip" aria-pressed="false">Oto yıkama</button><button type="button" class="x-chip" aria-pressed="false">Restoran</button><button type="button" class="x-chip" aria-pressed="false">Kafe</button><button type="button" class="x-chip" aria-pressed="false">Pastane / Fırın</button><button type="button" class="x-chip" aria-pressed="false">Avukat</button><button type="button" class="x-chip" aria-pressed="false">Klinik</button><button type="button" class="x-chip" aria-pressed="false">Emlak</button><button type="button" class="x-chip" aria-pressed="false">Elektrikçi</button><button type="button" class="x-chip" aria-pressed="false">Su tesisatçısı</button><button type="button" class="x-chip" aria-pressed="false">İnşaat</button><button type="button" class="x-chip" aria-pressed="false">Oto galeri</button><button type="button" class="x-chip" aria-pressed="false">Tekstil</button><button type="button" class="x-chip" aria-pressed="false">Terzi</button><button type="button" class="x-chip" aria-pressed="false">Kargo / Kurye</button><button type="button" class="x-chip" aria-pressed="false">Telefon tamircisi</button><button type="button" class="x-chip" aria-pressed="false">Atölye</button><button type="button" class="x-chip" aria-pressed="false">Nakliyat</button><button type="button" class="x-chip" aria-pressed="false">Kurs merkezi</button></div></div>
 <div class="x-msg"><div class="x-bub" id="xbub">Merhaba, ben kuaför işletmesi sahibiyim. Web sitesi yaptırmak istiyorum, ücretsiz teklif alabilir miyim?</div><a class="btn btn-primary" id="xwa" href="https://wa.me/905423954447?text=Merhaba%2C%20ben%20kuaf%C3%B6r%20i%C5%9Fletmesi%20sahibiyim.%20Web%20sitesi%20yapt%C4%B1rmak%20istiyorum%2C%20%C3%BCcretsiz%20teklif%20alabilir%20miyim%3F" target="_blank" rel="noopener noreferrer">WhatsApp'ta Aç</a></div>
 </div></div></section>
 
@@ -196,7 +212,7 @@ body = f'''</head>
 <form id="xform" novalidate>
 <div class="x-grid"><label>Adın soyadın<input id="xf-ad" type="text" autocomplete="name" placeholder="Örn. Ahmet Yılmaz"></label>
 <label>Telefonun<input id="xf-tel" type="tel" autocomplete="tel" placeholder="05xx xxx xx xx"></label></div>
-<div class="x-grid"><label>İşletme türü<select id="xf-tur"><option>Kuaför</option><option>Tamirci</option><option>Oto yıkama</option><option>Restoran</option><option>Avukat</option><option>Klinik</option><option>Atölye</option><option>Diğer</option></select></label>
+<div class="x-grid"><label>İşletme türü<select id="xf-tur"><option>Kuaför</option><option>Tamirci</option><option>Oto yıkama</option><option>Restoran</option><option>Kafe</option><option>Pastane / Fırın</option><option>Avukat</option><option>Klinik</option><option>Emlak</option><option>Elektrikçi</option><option>Su tesisatçısı</option><option>İnşaat</option><option>Oto galeri</option><option>Tekstil</option><option>Terzi</option><option>Kargo / Kurye</option><option>Telefon tamircisi</option><option>Atölye</option><option>Nakliyat</option><option>Kurs merkezi</option><option>Diğer</option></select></label>
 <label>Hangi şehir / ilçe<input id="xf-yer" type="text" placeholder="Örn. Osmangazi, Bursa"></label></div>
 <label>Eklemek istediğin not<textarea id="xf-not" rows="3" placeholder="Siteden ne bekliyorsun?"></textarea></label>
 <div class="x-fa"><a class="btn btn-primary" id="xf-wa" href="#" target="_blank" rel="noopener noreferrer">WhatsApp ile Gönder</a><a class="btn btn-outline" id="xf-ml" href="#">E-posta ile Gönder</a></div>
