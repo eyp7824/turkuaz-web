@@ -81,10 +81,11 @@ function render(stats){
    for(const period of ['today','week','month']){
      set('clickWhatsapp'+period,stats.contact[period]?.whatsapp??0);
      set('clickPhone'+period,stats.contact[period]?.phone??0);
+     set('clickEmail'+period,stats.contact[period]?.email??0);
    }
    clearRows('contactPageTable');
    (stats.contact.pages||[]).slice(0,12).forEach(x=>row('contactPageTable',
-     (x.kind==='whatsapp'?'WhatsApp':'Telefon')+' · '+(x.page||'/'),x.clicks||0));
+     (x.kind==='whatsapp'?'WhatsApp':x.kind==='email'?'E-posta':'Telefon')+' · '+(x.page||'/'),x.clicks||0));
    $('contactStats').classList.remove('hidden');
    set('contactStatsMessage','Gerçek tıklama verileri · mesaj veya tamamlanmış görüşme değildir.');
  }else{
@@ -131,8 +132,8 @@ window.T3ReceivePushToken = async function(deviceToken) {
 };
 function nativeNotification(event){
  const city=event.city||'Bilinmiyor',country=event.country||'Bilinmiyor';
- const isClick=/^(💬|☎)/.test(event.city||'');
- const title=isClick?'Turkuaz Web Bursa · İletişim tıklaması':'Turkuaz Web Bursa · Yeni ziyaret';
+ const lab=event.city||'';
+ const title=/WhatsApp|📲|💬/.test(lab)?'WhatsApp tıklandı':/E-posta|✉/.test(lab)?'E-posta tıklandı':/Telefon|📞|☎/.test(lab)?'Arama tıklandı':'Yeni ziyaretçi';
  const message=city+', '+country+' · '+(event.page||'/');
  if(window.TurkuazNative&&typeof window.TurkuazNative.showNotification==='function'){
    if(localStorage.getItem('tw-fcm-registered')==='true')return; // Push service handles delivery.

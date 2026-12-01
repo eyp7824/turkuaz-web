@@ -10,7 +10,7 @@ function ensureContactSchema(env) {
   if (!contactSchemaTask) contactSchemaTask=(async()=>{
     await env.DB.prepare(`CREATE TABLE IF NOT EXISTS contact_clicks (
       id TEXT PRIMARY KEY, visitor_id TEXT NOT NULL, clicked_at INTEGER NOT NULL,
-      kind TEXT NOT NULL CHECK(kind IN ('whatsapp','phone')), page TEXT NOT NULL
+      kind TEXT NOT NULL CHECK(kind IN ('whatsapp','phone','email')), page TEXT NOT NULL
     )`).run();
     await env.DB.prepare('CREATE INDEX IF NOT EXISTS idx_contact_clicks_at ON contact_clicks(clicked_at)').run();
   })().catch(error=>{contactSchemaTask=null;throw error});
@@ -130,7 +130,7 @@ async function recordContactClick(req,env,ctx) {
   let input;
   try{input=JSON.parse((await req.text()).slice(0,1025))}catch{return json({error:'json'},400,cors(req.headers.get('Origin')))}
   if(!input || !VALID.test(String(input.eventId||'')) || !VALID.test(String(input.id||'')) ||
-      !['whatsapp','phone'].includes(input.kind))return json({error:'invalid_click'},400,cors(req.headers.get('Origin')));
+      !['whatsapp','phone','email'].includes(input.kind))return json({error:'invalid_click'},400,cors(req.headers.get('Origin')));
   const page=clean(input.path||'/',150);
   if(!page.startsWith('/') || page.startsWith('/yonetim/'))return json({error:'invalid_page'},400,cors(req.headers.get('Origin')));
   await ensureContactSchema(env);
@@ -144,7 +144,7 @@ async function recordContactClick(req,env,ctx) {
     // /v1/events) show it too. It does not change visitor counts.
     const now=Date.now();
     // The Android app picks the alert sound from these exact prefixes.
-    const heading=input.kind==='whatsapp'?'📲 WhatsApp tıklandı':'📞 Telefon tıklandı';
+    const heading=input.kind==='whatsapp'?'📲 WhatsApp tıklandı':input.kind==='email'?'✉ E-posta tıklandı':'📞 Telefon tıklandı';
     const country=clean(req.cf?.country||'Bilinmiyor',50);
     const city=clean(req.cf?.city||'Bilinmiyor',70);
     // The Android app's background alert shows only "city, country", so the
@@ -183,9 +183,9 @@ async function stats(env) {
      FROM contact_clicks WHERE clicked_at>=? GROUP BY kind`).bind(today,week,month).all(),
   env.DB.prepare('SELECT page,kind,COUNT(*) AS clicks FROM contact_clicks WHERE clicked_at>=? GROUP BY page,kind ORDER BY clicks DESC LIMIT 12').bind(month).all()
  ]);
- const contact={today:{whatsapp:0,phone:0},week:{whatsapp:0,phone:0},month:{whatsapp:0,phone:0},pages:clickPages.results||[]};
+ const contact={today:{whatsapp:0,phone:0,email:0},week:{whatsapp:0,phone:0,email:0},month:{whatsapp:0,phone:0,email:0},pages:clickPages.results||[]};
  for(const row of clicks.results||[]){
-   if(row.kind==='whatsapp'||row.kind==='phone'){
+   if(row.kind==='whatsapp'||row.kind==='phone'||row.kind==='email'){
      contact.today[row.kind]=row.today||0;
      contact.week[row.kind]=row.week||0;
      contact.month[row.kind]=row.month||0;

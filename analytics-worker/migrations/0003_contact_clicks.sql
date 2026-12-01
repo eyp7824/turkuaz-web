@@ -4,7 +4,7 @@ CREATE TABLE IF NOT EXISTS contact_clicks (
  id TEXT PRIMARY KEY,
  visitor_id TEXT NOT NULL,
  clicked_at INTEGER NOT NULL,
- kind TEXT NOT NULL CHECK(kind IN ('whatsapp','phone')),
+ kind TEXT NOT NULL CHECK(kind IN ('whatsapp','phone','email')),
  page TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_contact_clicks_at ON contact_clicks(clicked_at);

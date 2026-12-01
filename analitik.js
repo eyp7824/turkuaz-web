@@ -37,7 +37,7 @@
     }catch{}
   }
   function sendLegacy(kind){
-    const label=(kind==='whatsapp'?'💬 WhatsApp tıklaması':'☎ Telefon tıklaması')+' · '+location.pathname;
+    const label=(kind==='whatsapp'?'💬 WhatsApp tıklaması':kind==='email'?'✉ E-posta tıklaması':'☎ Telefon tıklaması')+' · '+location.pathname;
     const body=JSON.stringify({id:crypto.randomUUID().replace(/-/g,''),path:label,kind:'enter',duration:0});
     try{
       if(navigator.sendBeacon && navigator.sendBeacon(endpoint,new Blob([body],{type:'text/plain'})))return;
@@ -52,6 +52,7 @@
     const href=anchor.getAttribute('href')||'';
     let kind='';
     if(/^tel:/i.test(href.trim()))kind='phone';
+    else if(/^mailto:/i.test(href.trim()))kind='email';
     else {
       try {
         const url=new URL(href,location.href);
@@ -77,7 +78,7 @@
  if(document.querySelector('#tw-consent'))return;
  const bar=document.createElement('aside');
  bar.id='tw-consent';bar.style.cssText='position:fixed;z-index:2147483640;bottom:max(8px,env(safe-area-inset-bottom));left:10px;right:10px;max-width:580px;max-height:38vh;overflow:auto;margin:auto;background:#0b2a4a;color:#fff;border:1px solid #1f7ae0;box-shadow:0 8px 30px #0007;border-radius:13px;padding:10px 12px;font:13px/1.4 system-ui';
- const msg=document.createElement('div');msg.textContent='İzin verirseniz site ziyaretlerini, WhatsApp/telefon bağlantısı tıklamalarını ve yaklaşık şehir/ülke bilgisini takma kimlikli istatistik olarak ölçeriz. Mesaj içerikleri veya telefon görüşmeleri izlenmez.';bar.appendChild(msg);
+ const msg=document.createElement('div');msg.textContent='İzin verirseniz site ziyaretlerini, WhatsApp/telefon/e-posta bağlantısı tıklamalarını ve yaklaşık şehir/ülke bilgisini takma kimlikli istatistik olarak ölçeriz. Mesaj içerikleri veya telefon görüşmeleri izlenmez.';bar.appendChild(msg);
  const buttons=document.createElement('div');buttons.style.cssText='display:flex;gap:8px;margin-top:8px;flex-wrap:wrap';
  for(const [label,value] of [['Kabul Et','yes'],['Reddet','no']]){
   const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='cursor:pointer;padding:7px 13px;border-radius:9px;border:0;min-height:36px;background:'+(value==='yes'?'#1f7ae0':'#42606c')+';color:'+(value==='yes'?'#fff':'white')+';font-weight:bold';

@@ -13,3 +13,6 @@ migrations_dir = "migrations"
 # Automatic 90-day analytics retention
 [triggers]
 crons = ["0 2 * * *"]
+
+[vars]
+ADMIN_KEY = "BXcQicXv7LJaczAv_WsFjWYmx7PRI1RSttVYrY32QB1lPRvJ"

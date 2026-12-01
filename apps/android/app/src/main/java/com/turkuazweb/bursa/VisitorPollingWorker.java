@@ -45,6 +45,7 @@ public final class VisitorPollingWorker extends Worker {
                     context.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)!=PackageManager.PERMISSION_GRANTED)
                 return Result.success();
 
+            Defaults.seed(context);
             String saved=NativeVault.read(context,"analytics");
             if(saved.isEmpty())return Result.success();
             JSONObject config=new JSONObject(saved);
@@ -69,8 +70,7 @@ public final class VisitorPollingWorker extends Worker {
                 return Result.success(); // Never notify for visits before setup.
             }
 
-            int visits=0;
-            String latest="";
+            int shown=0,extra=0;
             // The Worker returns up to 50 events per page; keep a bounded
             // catch-up loop so a busy day doesn't permanently skip visits.
             for(int page=0;page<10;page++) {
@@ -83,15 +83,23 @@ public final class VisitorPollingWorker extends Worker {
                     long id=event.optLong("id",0);
                     if(id<=cursor)continue;
                     cursor=id;
-                    visits++;
-                    latest=event.optString("city","Bilinmiyor")+", "+
-                            event.optString("country","Bilinmiyor");
+                    String label=event.optString("city","Bilinmiyor");
+                    String kind=Notifier.kindOf(label);
+                    String place=label.contains("·")?label.substring(label.lastIndexOf('·')+1).trim():label;
+                    String page=event.optString("page","/");
+                    String title,text;
+                    if("whatsapp".equals(kind)){title="📲 WhatsApp tıklandı";text=place+" · "+page;}
+                    else if("phone".equals(kind)){title="📞 Arama tıklandı";text=place+" · "+page;}
+                    else if("email".equals(kind)){title="✉ E-posta tıklandı";text=place+" · "+page;}
+                    else {title="🌐 Yeni ziyaretçi";text=place+", "+event.optString("country","Bilinmiyor")+" · "+page;}
+                    if(shown<6){Notifier.show(context,kind,title,text,(int)(20000+(id%100000)));shown++;}
+                    else extra++;
                 }
                 // Persist each completed page. Repeated runs never alert twice.
                 prefs.edit().putLong("cursor",cursor).commit();
                 if(events.length()<50)break;
             }
-            if(visits>0)notifyVisits(context,visits,latest);
+            if(extra>0)Notifier.show(context,"visit","Turkuaz Web Bursa",extra+" bildirim daha var. Uygulamayı açın.",12000);
         } catch(Exception ignored) {
             // Connectivity and authorization failures must not clear login data.
             // The next periodic execution retries without duplicating events.
@@ -128,24 +136,5 @@ public final class VisitorPollingWorker extends Worker {
                 return new JSONObject(output.toString(StandardCharsets.UTF_8.name()));
             }
         } finally {connection.disconnect();}
-    }
-
-    private static void notifyVisits(Context context,int count,String latest) {
-        NotificationManager manager=(NotificationManager)context.getSystemService(Context.NOTIFICATION_SERVICE);
-        if(manager==null)return;
-        manager.createNotificationChannel(new NotificationChannel(CHANNEL,
-                "Turkuaz Web Bursa ziyaretçi bildirimleri",NotificationManager.IMPORTANCE_HIGH));
-        Intent open=new Intent(context,MainActivity.class);
-        open.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_CLEAR_TOP|Intent.FLAG_ACTIVITY_SINGLE_TOP);
-        PendingIntent action=PendingIntent.getActivity(context,7,open,
-                PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);
-        String message=(count==1?"Yeni ziyaret: ":count+" yeni ziyaret. Son ziyaret: ")+latest;
-        Notification note=new Notification.Builder(context,CHANNEL)
-                .setSmallIcon(R.drawable.tw_icon)
-                .setContentTitle("Turkuaz Web Bursa · Ziyaretçi bildirimi")
-                .setContentText(message)
-                .setStyle(new Notification.BigTextStyle().bigText(message))
-                .setContentIntent(action).setAutoCancel(true).build();
-        manager.notify(12000,note);
     }
 }

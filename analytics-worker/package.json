@@ -13,9 +13,6 @@
   },
   "cloudflare": {
     "bindings": {
-      "ADMIN_KEY": {
-        "description": "Turkuaz Web Bursa yönetim ekranını koruyacak, bu projeye özel en az 32 karakterlik rastgele gizli anahtar. Oluşturduğunuz değeri sadece Cloudflare Worker secret olarak ve kendi Turkuaz Web Bursa uygulamanıza girin. Bu kodu GitHub'a veya sohbete koymayın."
-      },
       "TELEGRAM_BOT_TOKEN": {
         "description": "İSTEĞE BAĞLI: Telegram botunuzun belirteci. Uygulama kapalıyken telefon/Windows Telegram bildirimi için."
       },

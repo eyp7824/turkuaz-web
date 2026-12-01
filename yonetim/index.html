@@ -20,21 +20,22 @@ button{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:11px 
 <div class="c"><div class="n" id="weeklyVisits">—</div><div class="l">Son 7 gün</div></div>
 <div class="c"><div class="n" id="avgDuration">—</div><div class="l">Ort. kalış süresi</div></div>
 </div>
-<div class="c" id="contactStats"><h2>WhatsApp ve telefon tıklamaları</h2>
+<div class="c" id="contactStats"><h2>WhatsApp, telefon ve e-posta tıklamaları</h2>
 <div class="row3"><div></div><div class="l">Bugün</div><div class="l">7 gün</div></div>
 <div class="row3 wa"><div class="l">WhatsApp</div><div><div class="n" id="clickWhatsapptoday">0</div></div><div><div class="n" id="clickWhatsappweek">0</div></div></div>
 <div class="row3"><div class="l">Telefon</div><div><div class="n" id="clickPhonetoday">0</div></div><div><div class="n" id="clickPhoneweek">0</div></div></div>
-<p>Aylık: WhatsApp <b id="clickWhatsappmonth">0</b> · Telefon <b id="clickPhonemonth">0</b></p>
+<div class="row3"><div class="l">E-posta</div><div><div class="n" id="clickEmailtoday">0</div></div><div><div class="n" id="clickEmailweek">0</div></div></div>
+<p>Aylık: WhatsApp <b id="clickWhatsappmonth">0</b> · Telefon <b id="clickPhonemonth">0</b> · E-posta <b id="clickEmailmonth">0</b></p>
 <p id="contactStatsMessage"></p><div id="contactPageTable"></div></div>
 <div id="visitorTables" class="hidden"><div class="c" style="margin-top:10px"><h2>Şehirler</h2><p id="visitCity" class="hidden"></p><p id="visitCityStatus"></p><div id="cityTable"></div></div>
 <div class="c" style="margin-top:10px"><h2>Sayfalar</h2><div id="pageTable"></div></div>
 <div class="c" style="margin-top:10px"><h2>Son ziyaretler</h2><div id="recentTable"></div></div></div>
 <div class="c" style="margin-top:10px"><h2>Bağlantı ve bildirim</h2>
 <p id="analyticsConnection"></p><p id="analyticsMessage" class="hidden"></p>
-<input id="analyticsWorker" placeholder="Sunucu adresi" autocomplete="off">
-<input id="analyticsKey" type="password" placeholder="Yönetici anahtarı (ADMIN_KEY)" autocomplete="off">
+<input id="analyticsWorker" class="hidden" autocomplete="off">
+<input id="analyticsKey" class="hidden" type="password" autocomplete="off">
 <label class="hidden"><input type="checkbox" id="rememberAnalytics" checked> Beni hatırla</label>
-<button id="analyticsConnect">Bağlan</button><button id="analyticsNotify">Bildirimleri aç</button>
+<button id="analyticsConnect" class="hidden">Bağlan</button><button id="analyticsNotify">Bildirimleri aç</button>
 <p><b id="notifyStatus">Bağlı değil</b> · <span id="notifyDesc"></span></p></div>
 <script src="/assets/remember-auth.js"></script><script src="/assets/analytics-admin.js"></script>
 </body></html>

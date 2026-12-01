@@ -158,12 +158,8 @@ public class MainActivity extends Activity {
                 }
             }
         });
-        NotificationManager notifications = (NotificationManager)getSystemService(NOTIFICATION_SERVICE);
-        if (notifications != null) {
-            NotificationChannel channel = new NotificationChannel(VISIT_CHANNEL, "Turkuaz Web Bursa ziyaretçi bildirimleri", NotificationManager.IMPORTANCE_HIGH);
-            channel.setDescription("Turkuaz Web Bursa sitesine gelen yeni ziyaret bildirimleri.");
-            notifications.createNotificationChannel(channel);
-        }
+        Defaults.seed(this);
+        Notifier.ensureChannels(this);
         if (Build.VERSION.SDK_INT < 33 ||
                 checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)==PackageManager.PERMISSION_GRANTED)
             scheduleBackgroundVisits();
@@ -186,18 +182,7 @@ public class MainActivity extends Activity {
             runOnUiThread(() -> {
                 if (Build.VERSION.SDK_INT >= 33 &&
                     checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) return;
-                NotificationManager nm=(NotificationManager)getSystemService(NOTIFICATION_SERVICE);
-                if(nm==null) return;
-                Intent intent=new Intent(MainActivity.this,MainActivity.class);
-                intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-                PendingIntent tap=PendingIntent.getActivity(MainActivity.this,0,intent,
-                    PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-                Notification n=new Notification.Builder(MainActivity.this,VISIT_CHANNEL)
-                    .setSmallIcon(R.drawable.tw_icon)
-                    .setContentTitle(title==null?"Turkuaz Web Bursa":title.substring(0,Math.min(70,title.length())))
-                    .setContentText(message==null?"Yeni ziyaret":message.substring(0,Math.min(150,message.length())))
-                    .setAutoCancel(true).setContentIntent(tap).build();
-                nm.notify(++notificationId,n);
+                Notifier.show(MainActivity.this,Notifier.kindOf(title),title==null?"Turkuaz Web Bursa":title.substring(0,Math.min(70,title.length())),message==null?"Yeni ziyaret":message.substring(0,Math.min(150,message.length())),++notificationId);
             });
         }
     }
