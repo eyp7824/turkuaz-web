@@ -136,6 +136,7 @@ function nativeNotification(event){
  const title=/WhatsApp|📲|💬/.test(lab)?'WhatsApp tıklandı':/E-posta|✉/.test(lab)?'E-posta tıklandı':/Telefon|📞|☎/.test(lab)?'Arama tıklandı':'Yeni ziyaretçi';
  const message=city+', '+country+' · '+(event.page||'/');
  if(window.TurkuazNative&&typeof window.TurkuazNative.showNotification==='function'){
+   return; // Android uygulamasındaki canlı takip servisi bildirimi zaten gönderiyor.
    if(localStorage.getItem('tw-fcm-registered')==='true')return; // Push service handles delivery.
    window.TurkuazNative.showNotification(title,message);return;
  }
