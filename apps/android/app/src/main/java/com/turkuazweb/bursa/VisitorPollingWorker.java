@@ -86,12 +86,12 @@ public final class VisitorPollingWorker extends Worker {
                     String label=event.optString("city","Bilinmiyor");
                     String kind=Notifier.kindOf(label);
                     String place=label.contains("·")?label.substring(label.lastIndexOf('·')+1).trim():label;
-                    String page=event.optString("page","/");
+                    String pg=event.optString("page","/");
                     String title,text;
-                    if("whatsapp".equals(kind)){title="📲 WhatsApp tıklandı";text=place+" · "+page;}
-                    else if("phone".equals(kind)){title="📞 Arama tıklandı";text=place+" · "+page;}
-                    else if("email".equals(kind)){title="✉ E-posta tıklandı";text=place+" · "+page;}
-                    else {title="🌐 Yeni ziyaretçi";text=place+", "+event.optString("country","Bilinmiyor")+" · "+page;}
+                    if("whatsapp".equals(kind)){title="📲 WhatsApp tıklandı";text=place+" · "+pg;}
+                    else if("phone".equals(kind)){title="📞 Arama tıklandı";text=place+" · "+pg;}
+                    else if("email".equals(kind)){title="✉ E-posta tıklandı";text=place+" · "+pg;}
+                    else {title="🌐 Yeni ziyaretçi";text=place+", "+event.optString("country","Bilinmiyor")+" · "+pg;}
                     if(shown<6){Notifier.show(context,kind,title,text,(int)(20000+(id%100000)));shown++;}
                     else extra++;
                 }
