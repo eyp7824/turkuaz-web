@@ -4,8 +4,8 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <application android:name=".TurkuazApp" android:allowBackup="false"
         android:label="Turkuaz Web Bursa"
-        android:icon="@drawable/tw_icon"
-        android:roundIcon="@drawable/tw_icon"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:usesCleartextTraffic="false"
         android:theme="@style/Theme.TurkuazWebBursa">

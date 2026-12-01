@@ -55,7 +55,7 @@ final class Notifier {
         PendingIntent tap = PendingIntent.getActivity(c, 7, open,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         Notification n = new Notification.Builder(c, channel)
-                .setSmallIcon(R.drawable.tw_icon)
+                .setSmallIcon(R.drawable.tw_notif)
                 .setContentTitle(title)
                 .setContentText(message)
                 .setStyle(new Notification.BigTextStyle().bigText(message))

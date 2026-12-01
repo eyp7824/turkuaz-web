@@ -16,6 +16,24 @@ function ensureContactSchema(env) {
   })().catch(error=>{contactSchemaTask=null;throw error});
   return contactSchemaTask;
 }
+
+const SETTINGS_FIELDS={heroTitle:200,heroDesc:420,bannerText:160};
+async function ensureSettings(env){
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS site_settings (id INTEGER PRIMARY KEY CHECK(id=1), body TEXT NOT NULL, updated_at INTEGER NOT NULL)').run();
+}
+function cleanSettings(input){
+  const out={};
+  for(const [k,max] of Object.entries(SETTINGS_FIELDS)) if(typeof input[k]==='string') out[k]=clean(input[k],max);
+  if(typeof input.accent==='string'&&/^#[0-9a-fA-F]{6}$/.test(input.accent)) out.accent=input.accent;
+  out.bannerOn=input.bannerOn===true;
+  for(const k of ['wa','phone']){const d=String(input[k]||'').replace(/\D/g,'');if(d.length>=10&&d.length<=15)out[k]=d}
+  return out;
+}
+async function readSettings(env){
+  await ensureSettings(env);
+  const row=await env.DB.prepare('SELECT body,updated_at FROM site_settings WHERE id=1').first();
+  return row?{...JSON.parse(row.body),updated:row.updated_at}:{updated:0};
+}
 function json(obj, status = 200, extra = {}) {
   return new Response(JSON.stringify(obj), {status, headers: {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store',...extra}});
 }
@@ -226,6 +244,21 @@ export default {
   }
   if (path==='/v1/contact-click' && req.method==='POST') {
     try {return await recordContactClick(req,env,ctx)} catch(e){return json({error:'contact_click_failed'},500,cors(origin))}
+  }
+  if (path==='/v1/settings' && req.method==='GET') {
+    try{return json(await readSettings(env),200,{'Access-Control-Allow-Origin':'*','Cache-Control':'public, max-age=20'})}catch{return json({updated:0},200,{'Access-Control-Allow-Origin':'*'})}
+  }
+  if (path==='/v1/settings' && req.method==='POST') {
+    if(!allow(req) || !authed(req,env)) return json({error:'Erişim reddedildi'},401,cors(origin));
+    if(Number(req.headers.get('Content-Length')||0)>4096)return json({error:'too_large'},413,cors(origin));
+    try{
+      const input=JSON.parse((await req.text()).slice(0,4097));
+      const value=cleanSettings(input&&typeof input==='object'?input:{});
+      await ensureSettings(env);
+      const now=Date.now();
+      await env.DB.prepare('INSERT INTO site_settings(id,body,updated_at) VALUES(1,?,?) ON CONFLICT(id) DO UPDATE SET body=excluded.body,updated_at=excluded.updated_at').bind(JSON.stringify(value),now).run();
+      return json({ok:true,updated:now,...value},200,cors(origin));
+    }catch{return json({error:'save_failed'},400,cors(origin))}
   }
   if ((path==='/v1/stats'||path==='/v1/events')&&req.method==='GET') {
     if(!allow(req) || !authed(req,env)) return json({error:'Erişim reddedildi'},401,cors(origin));

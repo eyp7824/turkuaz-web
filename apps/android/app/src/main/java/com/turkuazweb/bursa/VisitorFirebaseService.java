@@ -30,7 +30,7 @@ public class VisitorFirebaseService extends FirebaseMessagingService {
         Intent i=new Intent(this,MainActivity.class);
         i.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_SINGLE_TOP|Intent.FLAG_ACTIVITY_CLEAR_TOP);
         PendingIntent p=PendingIntent.getActivity(this,1,i,PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);
-        Notification note=new Notification.Builder(this,CHANNEL).setSmallIcon(R.drawable.tw_icon)
+        Notification note=new Notification.Builder(this,CHANNEL).setSmallIcon(R.drawable.tw_notif)
           .setContentTitle(title).setContentText(body).setAutoCancel(true)
           .setContentIntent(p).build();
         nm.notify((int)(System.currentTimeMillis()%Integer.MAX_VALUE),note);

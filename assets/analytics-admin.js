@@ -229,6 +229,7 @@ $('analyticsKey').addEventListener('change',()=>{
  const typed=$('analyticsKey').value.trim();
  if(typed.length>=32){key=typed;saveAuthorization()}
 });
+window.TWAuth={get:()=>({worker,key})};
 restoreAuthorization();
 timer=setInterval(refresh,12000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
