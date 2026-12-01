@@ -80,10 +80,10 @@ def page(slug, title, desc, h1, lead, body, faq=None, eyebrow="", related=None):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}og-image.png">
+<meta property="og:image" content="{BASE}og-uludag.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#071d2b">
-<link rel="stylesheet" href="{up}style.css?v=5d7f79d8">
+<link rel="stylesheet" href="{up}style.css?v=ba42b344">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>

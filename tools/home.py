@@ -9,7 +9,7 @@ head = src[:src.index("</head>")]
 floats = re.search(r'(<a class="float-btn float-call".*?</a>\s*<a class="float-btn float-wa".*?</a>)', src, re.S).group(1)
 
 STYLE_VER = True
-head = re.sub(r'href="style\.css(\?v=\w+)?"', 'href="style.css?v=5d7f79d8"', head)
+head = re.sub(r'href="style\.css(\?v=\w+)?"', 'href="style.css?v=ba42b344"', head)
 
 # head: yeni başlık/açıklama
 head = head.replace('<link rel="icon" href="favicon.svg" type="image/svg+xml">','<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">') if 'apple-touch-icon' not in head else head
@@ -18,13 +18,16 @@ head = re.sub(r"<title>.*?</title>",
 head = re.sub(r'<meta name="description" content="[^"]*">',
               '<meta name="description" content="Web tasarım ve web sitesi yaptırma: esnaf ve işletmeler için mobil uyumlu, Google\'a uygun siteler. Tek sayfa site 10.000 TL\'den, 2 günde teslim.">', head)
 if 'og:image' not in head:
-    head = head.replace('<meta name="theme-color"', '<meta property="og:image" content="https://turkuazwebbursa.com/og-image.png">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="theme-color"',1)
+    head = head.replace('<meta name="theme-color"', '<meta property="og:image" content="https://turkuazwebbursa.com/og-uludag.png">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="theme-color"',1)
 head = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Web Tasarım ve Web Sitesi Yaptırma | Turkuaz Web Bursa">', head)
+head = head.replace('og-image.png','og-uludag.png')
+if 'twitter:image' not in head:
+    head = head.replace('<meta name="theme-color"','<meta name="twitter:image" content="https://turkuazwebbursa.com/og-uludag.png">\n<meta name="theme-color"',1)
 
 ORG = {"@context": "https://schema.org", "@graph": [
   {"@type": "ProfessionalService", "@id": "https://turkuazwebbursa.com/#org", "name": "Turkuaz Web Bursa",
    "url": "https://turkuazwebbursa.com/", "logo": "https://turkuazwebbursa.com/logo-512.png",
-   "image": "https://turkuazwebbursa.com/og-image.png", "telephone": "+905423954447", "email": "bilgi@turkuazwebbursa.com",
+   "image": "https://turkuazwebbursa.com/og-uludag.png", "telephone": "+905423954447", "email": "bilgi@turkuazwebbursa.com",
    "address": {"@type": "PostalAddress", "streetAddress": "Hamitler Mahallesi, Bostancı Caddesi No:5F", "addressLocality": "Osmangazi", "addressRegion": "Bursa", "postalCode": "16160", "addressCountry": "TR"},
    "areaServed": {"@type": "Country", "name": "Türkiye"},
    "description": "Esnaf ve işletmeler için web tasarım ve SEO hizmeti"},
@@ -158,6 +161,18 @@ body = f'''</head>
 <div class="ref-badge">{ICON["globe"]}<span>turkuaz3d.com</span></div>
 </div></section>
 
+<section id="son-yazilar"><div class="container">
+<div class="head center reveal"><span class="eyebrow">Son rehber yazıları</span><h2>İşletmeniz için kısa ve sade rehberler</h2>
+<p class="lead">Web sitesi, alan adı ve Google'da görünürlük hakkında bilmeniz gerekenler.</p></div>
+<div class="grid4 links x-yz">
+<a class="svc reveal" href="rehber/web-sitesi-ne-kadar-surede-yapilir/"><span class="x-new">Rehber</span><h3>Web Sitesi Ne Kadar Sürede Yapılır?</h3><p>Gerçekçi süreler ve süreyi uzatan nedenler.</p><span>Oku →</span></a>
+<a class="svc reveal" href="rehber/alan-adi-nasil-alinir/"><span class="x-new">Rehber</span><h3>Alan Adı Nasıl Alınır?</h3><p>Nelere dikkat etmeli?</p><span>Oku →</span></a>
+<a class="svc reveal" href="rehber/web-sitesi-seo-kontrol-listesi/"><span class="x-new">Rehber</span><h3>Web Sitesi SEO Kontrol Listesi</h3><p>10 maddede Google'a uygunluk.</p><span>Oku →</span></a>
+<a class="svc reveal" href="rehber/sitem-neden-google-da-cikmiyor/"><span class="x-new">Rehber</span><h3>Sitem Neden Google'da Çıkmıyor?</h3><p>8 olası neden ve çözüm.</p><span>Oku →</span></a>
+<a class="svc reveal" href="rehber/instagram-mi-web-sitesi-mi/"><span class="x-new">Rehber</span><h3>Instagram mı, Web Sitesi mi?</h3><p>Esnaf için karşılaştırma.</p><span>Oku →</span></a>
+<a class="svc reveal" href="rehber/tek-sayfa-mi-cok-sayfali-mi/"><span class="x-new">Rehber</span><h3>Tek Sayfa mı, Çok Sayfalı mı?</h3><p>Hangisi size uygun?</p><span>Oku →</span></a>
+</div><p class="center" style="margin-top:22px"><a class="btn btn-outline" href="rehber/">Tüm rehberler →</a></p></div></section>
+
 <section id="sayfalar"><div class="container">
 <div class="head center reveal"><span class="eyebrow">Rehberler</span><h2>Daha fazla bilgi</h2></div>
 <div class="grid4 links">
@@ -174,6 +189,18 @@ body = f'''</head>
 <div class="x-chips" id="xchips"><button type="button" class="x-chip" aria-pressed="true">Kuaför</button><button type="button" class="x-chip" aria-pressed="false">Tamirci</button><button type="button" class="x-chip" aria-pressed="false">Oto yıkama</button><button type="button" class="x-chip" aria-pressed="false">Restoran</button><button type="button" class="x-chip" aria-pressed="false">Avukat</button><button type="button" class="x-chip" aria-pressed="false">Klinik</button><button type="button" class="x-chip" aria-pressed="false">Atölye</button></div></div>
 <div class="x-msg"><div class="x-bub" id="xbub">Merhaba, ben kuaför işletmesi sahibiyim. Web sitesi yaptırmak istiyorum, ücretsiz teklif alabilir miyim?</div><a class="btn btn-primary" id="xwa" href="https://wa.me/905423954447?text=Merhaba%2C%20ben%20kuaf%C3%B6r%20i%C5%9Fletmesi%20sahibiyim.%20Web%20sitesi%20yapt%C4%B1rmak%20istiyorum%2C%20%C3%BCcretsiz%20teklif%20alabilir%20miyim%3F" target="_blank" rel="noopener noreferrer">WhatsApp'ta Aç</a></div>
 </div></div></section>
+
+<section id="teklif-formu" class="mist"><div class="container narrow"><div class="x-form reveal">
+<div class="head center" style="margin-bottom:20px"><span class="eyebrow">Teklif formu</span><h2>Bilgilerini yaz, teklifi hazırlayalım</h2>
+<p class="lead">Gönder'e basınca bilgilerin WhatsApp ya da e-posta mesajı olarak hazır gelir.</p></div>
+<form id="xform" novalidate>
+<div class="x-grid"><label>Adın soyadın<input id="xf-ad" type="text" autocomplete="name" placeholder="Örn. Ahmet Yılmaz"></label>
+<label>Telefonun<input id="xf-tel" type="tel" autocomplete="tel" placeholder="05xx xxx xx xx"></label></div>
+<div class="x-grid"><label>İşletme türü<select id="xf-tur"><option>Kuaför</option><option>Tamirci</option><option>Oto yıkama</option><option>Restoran</option><option>Avukat</option><option>Klinik</option><option>Atölye</option><option>Diğer</option></select></label>
+<label>Hangi şehir / ilçe<input id="xf-yer" type="text" placeholder="Örn. Osmangazi, Bursa"></label></div>
+<label>Eklemek istediğin not<textarea id="xf-not" rows="3" placeholder="Siteden ne bekliyorsun?"></textarea></label>
+<div class="x-fa"><a class="btn btn-primary" id="xf-wa" href="#" target="_blank" rel="noopener noreferrer">WhatsApp ile Gönder</a><a class="btn btn-outline" id="xf-ml" href="#">E-posta ile Gönder</a></div>
+<p class="x-fn">Bilgilerin sadece teklif hazırlamak için kullanılır.</p></form></div></div></section>
 
 <section id="sss" class="mist"><div class="container narrow">
 <div class="head center reveal"><span class="eyebrow">Sık sorulanlar</span><h2>Aklınıza takılanlar</h2></div>
@@ -200,6 +227,13 @@ els.forEach(function(e){{io.observe(e)}})}})();
 (function(){{var q=document.getElementById('xq');if(q&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){{var qs=['bursa kuaför','osmangazi oto yıkama','nilüfer avukat','hamitler restoran'],qi=0;(function loop(){{var t=qs[qi%qs.length],n=0;(function type(){{if(n<=t.length){{q.textContent=t.slice(0,n++);setTimeout(type,70)}}else setTimeout(function(){{var d=t.length;(function del(){{if(d>0){{q.textContent=t.slice(0,--d);setTimeout(del,35)}}else{{qi++;setTimeout(loop,300)}}}})()}},2200)}})()}})()}}
 var bub=document.getElementById('xbub'),wa=document.getElementById('xwa'),chips=document.querySelectorAll('#xchips .x-chip');
 chips.forEach(function(c){{c.addEventListener('click',function(){{chips.forEach(function(x){{x.setAttribute('aria-pressed','false')}});c.setAttribute('aria-pressed','true');var t='Merhaba, ben '+c.textContent.toLowerCase()+' işletmesi sahibiyim. Web sitesi yaptırmak istiyorum, ücretsiz teklif alabilir miyim?';bub.textContent=t;wa.href='https://wa.me/905423954447?text='+encodeURIComponent(t)}})}})}})();
+</script>
+<script>
+(function(){{var ad=document.getElementById('xf-ad'),tel=document.getElementById('xf-tel'),tur=document.getElementById('xf-tur'),yer=document.getElementById('xf-yer'),nt=document.getElementById('xf-not'),wa=document.getElementById('xf-wa'),ml=document.getElementById('xf-ml');if(!ad)return;
+function msg(){{var t='Merhaba, ben '+(ad.value.trim()||'[adım]')+'. '+tur.value+' işletmesi için web sitesi yaptırmak istiyorum.';if(yer.value.trim())t+=' Yerim: '+yer.value.trim()+'.';if(nt.value.trim())t+=' Notum: '+nt.value.trim()+'.';if(tel.value.trim())t+=' Telefonum: '+tel.value.trim()+'.';return t+' Ücretsiz teklif alabilir miyim?'}}
+function upd(){{var t=msg();wa.href='https://wa.me/905423954447?text='+encodeURIComponent(t);ml.href='mailto:bilgi@turkuazwebbursa.com?subject='+encodeURIComponent('Web sitesi teklif talebi')+'&body='+encodeURIComponent(t)}}
+['input','change'].forEach(function(e){{document.getElementById('xform').addEventListener(e,upd)}});upd();
+document.getElementById('xform').addEventListener('submit',function(e){{e.preventDefault()}})}})();
 </script>
 </body>
 </html>

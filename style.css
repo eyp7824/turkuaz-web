@@ -268,3 +268,16 @@ body.home .cta .loc-text h3,body.home .cta .loc-text address{color:#2a1203}
 @media(max-width:860px){.x-wz{grid-template-columns:1fr}.x-gs{transform:none;animation:xfl2 7s ease-in-out infinite;margin-top:18px}@keyframes xfl2{50%{transform:translateY(-8px)}}.x-fc.f1{left:-4px}.x-fc.f2{right:-2px}}
 @media(prefers-reduced-motion:reduce){.x-stars i,.x-sun,.x-cloud,.x-gs,.x-fc,.x-mq div,.home-hero h1 span,.home-hero .hero-actions .btn-primary::after{animation:none!important}}
 .x-gsv .fbadge{display:none}
+/* teklif formu ve rehber kartları */
+.x-yz .svc{position:relative}.x-new{position:absolute;top:14px;right:14px;background:#06ddd8;color:#032029!important;font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px}
+.x-form{padding:clamp(20px,4vw,36px);border-radius:26px;background:linear-gradient(135deg,var(--u-card),transparent);border:1px solid var(--u-cb)}
+.x-form label{display:block;font-weight:600;font-size:.92rem;color:#d6eff1;margin-bottom:14px}
+.x-form input,.x-form select,.x-form textarea{display:block;width:100%;margin-top:6px;padding:13px 14px;border-radius:14px;border:1.5px solid var(--u-cb);background:rgba(255,255,255,.08);color:#fff;font:500 16px system-ui,sans-serif;min-height:48px}
+.x-form select option{color:#102737}
+.x-form input::placeholder,.x-form textarea::placeholder{color:#8fb7bc}
+.x-form input:focus,.x-form select:focus,.x-form textarea:focus{outline:3px solid #06ddd8;outline-offset:1px}
+.x-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.x-fa{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.x-fn{margin:14px 0 0;color:var(--u-mut);font-size:.85rem}
+@media(max-width:640px){.x-grid{grid-template-columns:1fr}.x-fa .btn{width:100%;justify-content:center}}
+.x-yz .svc{padding-top:48px}.x-new{top:14px;left:26px;right:auto}
