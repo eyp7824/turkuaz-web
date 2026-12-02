@@ -197,6 +197,48 @@ add("rehber/web-sitesi-seo-kontrol-listesi/",
     eyebrow="Rehber • SEO",
     related=REL_ALL)
 
+add("rehber/web-sitesine-whatsapp-butonu-ekleme/",
+    "Web Sitesine WhatsApp Butonu Nasıl Eklenir?",
+    "Web sitesine WhatsApp butonu eklemek için wa.me bağlantısı, hazır mesaj ve yüzen buton yöntemi. İşletmeler için adım adım, sade rehber.",
+    "Web Sitesine WhatsApp Butonu Nasıl Eklenir?",
+    "Müşteri tek dokunuşla size yazsın istiyorsanız WhatsApp butonu en kolay yöntemlerden biridir. Nasıl eklendiğini ve nelere dikkat edileceğini anlattık.",
+    """
+<h2>WhatsApp butonu neden işe yarar?</h2>
+<p>Çoğu müşteri telefonla aramak yerine mesaj atmayı tercih eder. Sitenizde tek dokunuşla açılan bir WhatsApp butonu olduğunda müşteri numarayı kaydetmek ya da formu doldurmak zorunda kalmaz. Esnaf ve küçük işletmeler için hızlı iletişimin en pratik yollarından biridir.</p>
+<h2>1. Bağlantıyı doğru yazın: wa.me</h2>
+<p>WhatsApp butonu aslında bir bağlantıdır. Adresin biçimi şöyledir: <em>https://wa.me/90XXXXXXXXXX</em>. Numarayı <strong>ülke koduyla</strong> yazın; başında 0, + işareti, boşluk ya da parantez olmaz. Türkiye için 90 ile başlar. Örneğin 0555 111 22 33 numarası <em>905551112233</em> olarak yazılır.</p>
+<h2>2. Hazır mesaj ekleyin</h2>
+<p>Bağlantının sonuna <em>?text=</em> ekleyerek mesajı önceden yazdırabilirsiniz. Müşteri butona bastığında WhatsApp açılır ve mesaj hazır gelir; gönder demesi yeterli olur. Mesajdaki boşluk ve Türkçe karakterlerin bağlantıya uygun biçimde kodlanması gerekir. Hazır mesaj kısa ve net olmalı: "Merhaba, fiyat bilgisi almak istiyorum" gibi.</p>
+<h2>3. Butonu nereye koymalı?</h2>
+<ul>
+<li><strong>Yüzen buton:</strong> Ekranın köşesinde sabit durur, sayfa kaydırılırken de görünür. Mobilde en çok kullanılan yerdir.</li>
+<li><strong>Ana sayfanın üst bölümü:</strong> Ziyaretçi sayfayı açar açmaz ulaşabilmeli.</li>
+<li><strong>İletişim sayfası:</strong> Telefon, adres ve harita ile birlikte yer almalı.</li>
+<li><strong>Hizmet sayfaları:</strong> Müşteri ilgilendiği hizmetin sayfasındayken yazabilmeli.</li>
+</ul>
+<h2>4. Telefon butonuyla birlikte kullanın</h2>
+<p>Bazı müşteriler yazmayı, bazıları aramayı sever. WhatsApp butonunun yanında <em>tel:</em> bağlantısıyla çalışan bir arama butonu da bulunsun. Telefonda dokunmak aramayı başlatır.</p>
+<h2>5. Sık yapılan hatalar</h2>
+<ul>
+<li>Numarayı 0 ya da + ile yazmak; bağlantı açılmaz.</li>
+<li>Butonun mobilde çok küçük olması; parmakla basması zor olur.</li>
+<li>Hazır mesajı çok uzun yazmak.</li>
+<li>Numarayı değiştirip eski bağlantıyı güncellememek.</li>
+<li>WhatsApp'ı kullanmadığınız bir numarayı yazmak.</li>
+</ul>
+<h2>Bilmeniz gerekenler</h2>
+<p>Bilgisayarda butona basan kişi için WhatsApp Web ya da masaüstü uygulaması açılır; telefonda doğrudan uygulama açılır. İşletme için ayrı bir numara kullanacaksanız WhatsApp Business uygulaması mesajlarınızı düzenli tutmanıza yardımcı olabilir.</p>
+<h2>Kendiniz uğraşmak istemezseniz</h2>
+<p>Web sitenizi hazırlarken WhatsApp ve arama butonlarını, hazır mesajla birlikte, doğru yerlere biz yerleştiriyoruz. Ayrıntı için <a href="{UP}web-tasarim/">web tasarım</a> ve <a href="{UP}esnaf-web-sitesi/">esnaf web sitesi</a> sayfalarına bakabilir ya da bize WhatsApp'tan yazabilirsiniz.</p>
+""",
+    faq=[
+        ("WhatsApp butonu için numara nasıl yazılır?", "Ülke koduyla ve boşluksuz yazılır; başında 0 ya da + olmaz. Türkiye için 90 ile başlar, örneğin 905551112233."),
+        ("WhatsApp butonuna hazır mesaj eklenebilir mi?", "Evet. Bağlantının sonuna ?text= ekleyip mesajı yazarsınız. Müşteri butona bastığında mesaj hazır gelir."),
+        ("Butonu nereye koymak en iyisi?", "Mobilde ekranın köşesinde duran yüzen buton, ana sayfanın üst bölümü ve iletişim sayfası en çok işe yarayan yerlerdir."),
+    ],
+    eyebrow="Rehber • İletişim",
+    related=REL_ALL)
+
 add("rehber/tek-sayfa-mi-cok-sayfali-mi/",
     "Tek Sayfa mı, Çok Sayfalı Site mi? Hangisi Size Uygun?",
     "Tek sayfa web sitesi mi, çok sayfalı kurumsal site mi? İşletmeniz için hangisinin doğru olduğunu karşılaştırmalı anlattık.",
