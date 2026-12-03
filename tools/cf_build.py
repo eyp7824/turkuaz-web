@@ -4,7 +4,7 @@ import os, shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "dist")
-EXCLUDE = {".git", ".github", "dist", "tools", "brand", "README.md", "node_modules", "analytics-worker", "apps"}
+EXCLUDE = {".git", ".github", "dist", "tools", "brand", "README.md", "node_modules", "analytics-worker", "apps", "functions"}
 
 if os.path.exists(OUT):
     shutil.rmtree(OUT)
