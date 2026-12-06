@@ -22,6 +22,12 @@ ILCELER = [
     ("mudanya", "Mudanya", "Mudanya; Bademli ve Göynüklü gibi mahalleleriyle sahil kesimini de kapsar. Mudanya'daki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
     ("gemlik", "Gemlik", "Gemlik'teki (Şükriye gibi mahalleler dahil) işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
     ("inegol", "İnegöl", "İnegöl'deki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
+    ("kestel", "Kestel", "Kestel'deki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
+    ("gursu", "Gürsu", "Gürsu'deki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
+    ("karacabey", "Karacabey", "Karacabey'deki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
+    ("orhangazi", "Orhangazi", "Orhangazi'deki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
+    ("mustafakemalpasa", "Mustafakemalpaşa", "Mustafakemalpaşa'deki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
+    ("iznik", "İznik", "İznik'deki işletmelere telefon, WhatsApp ve online görüşmeyle hizmet veriyoruz."),
 ]
 
 def _liste(prefix, items, self_slug=None, suffix="-web-tasarim/"):

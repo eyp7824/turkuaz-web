@@ -127,13 +127,14 @@ exec(open(os.path.join(HERE, "overrides.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content2.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content3.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "content6.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "content5.py"), encoding="utf-8").read())
 
 # sitemap
 urls = [""] + [p for p in PAGES]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in urls:
-    sm.append("<url><loc>%s%s</loc><lastmod>2026-12-01</lastmod></url>" % (BASE, u))
+    sm.append("<url><loc>%s%s</loc><lastmod>2026-12-06</lastmod></url>" % (BASE, u))
 sm.append("</urlset>")
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm) + "\n")
 open(os.path.join(ROOT, "robots.txt"), "w").write("User-agent: *\nAllow: /\nDisallow: /yonetim/\n\nSitemap: %ssitemap.xml\n" % BASE)

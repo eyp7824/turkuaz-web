@@ -268,6 +268,14 @@ add("rehber/",
 <li><a href="{UP}rehber/web-sitesi-nasil-yapilir/"><strong>Web Sitesi Nasıl Yapılır?</strong></a> İşletmeler için adım adım rehber.</li>
 <li><a href="{UP}rehber/google-isletme-profili-nasil-acilir/"><strong>Google İşletme Profili Nasıl Açılır?</strong></a> Haritada ve yerel aramalarda görünmek için.</li>
 <li><a href="{UP}rehber/isletme-icin-web-sitesi-neden-gerekli/"><strong>İşletme İçin Web Sitesi Neden Gerekli?</strong></a> Sitesi olmayan işletme neleri kaçırır?</li>
+<li><a href="{UP}rehber/yerel-seo-nedir/"><strong>Yerel SEO Nedir?</strong></a> Şehrinizdeki aramalarda görünmenin yolları.</li>
+<li><a href="{UP}rehber/mobil-uyumlu-web-sitesi-nedir/"><strong>Mobil Uyumlu Web Sitesi Nedir?</strong></a> Telefonda rahat kullanım neden önemli?</li>
+<li><a href="{UP}rehber/web-sitesi-hizi-nasil-artirilir/"><strong>Web Sitesi Hızı Nasıl Artırılır?</strong></a> Yavaş site neden zarar verir?</li>
+<li><a href="{UP}rehber/web-sitesi-icin-icerik-nasil-hazirlanir/"><strong>Web Sitesi İçin İçerik Nasıl Hazırlanır?</strong></a> Metin ve fotoğraf listesi.</li>
+<li><a href="{UP}rehber/ssl-https-nedir-neden-onemli/"><strong>SSL ve HTTPS Nedir?</strong></a> "Güvenli değil" uyarısı neden çıkar?</li>
+<li><a href="{UP}rehber/web-sitesi-bakim-ve-guncelleme/"><strong>Web Sitesi Bakımı ve Güncelleme</strong></a> Yayına aldıktan sonra ne yapılır?</li>
+<li><a href="{UP}rehber/google-yorumlari-nasil-artirilir/"><strong>Google Yorumları Nasıl Artırılır?</strong></a> Dürüst ve kurallara uygun yöntemler.</li>
+<li><a href="{UP}rehber/wordpress-mi-ozel-kod-mu/"><strong>WordPress mi, Özel Kodlanmış Site mi?</strong></a> Küçük işletme için seçim rehberi.</li>
 </ul>
 <h2>Hizmet sayfaları</h2>
 <ul>
