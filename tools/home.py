@@ -174,10 +174,12 @@ body = f'''</head>
 </ol></div></section>
 
 <section id="referans" class="mist"><div class="container ref reveal">
-<div><span class="eyebrow">Referans</span><h2>Gerçek bir işletme sitesi: Turkuaz 3D</h2>
-<p class="lead">Bursa'daki 3D baskı işletmemizin sitesini biz tasarladık ve yayınlıyoruz. Nasıl çalıştığımızı görmek için inceleyin.</p>
-<a class="btn btn-primary" href="https://turkuaz3d.com" target="_blank" rel="noopener noreferrer">turkuaz3d.com'u İncele ↗</a></div>
-<div class="ref-badge">{ICON["globe"]}<span>turkuaz3d.com</span></div>
+<div><span class="eyebrow">Referans</span><h2>Gerçek işletme siteleri</h2>
+<p class="lead">Turkuaz 3D ve Bursa Su Tesisatçısı ES sitelerini biz hazırladık ve yayınlıyoruz. Nasıl çalıştığımızı görmek için inceleyin.</p>
+<a class="btn btn-primary" href="https://turkuaz3d.com" target="_blank" rel="noopener noreferrer">turkuaz3d.com'u İncele ↗</a>
+<a class="btn btn-outline" href="https://sutesisatcisies.com" target="_blank" rel="noopener noreferrer">sutesisatcisies.com'u İncele ↗</a></div>
+<div class="ref-badges"><a class="ref-badge" href="https://turkuaz3d.com" target="_blank" rel="noopener noreferrer">{ICON["globe"]}<span>turkuaz3d.com</span></a>
+<a class="ref-badge" href="https://sutesisatcisies.com" target="_blank" rel="noopener noreferrer">{ICON["globe"]}<span>sutesisatcisies.com</span></a></div>
 </div></section>
 
 <section id="son-yazilar"><div class="container">
