@@ -178,8 +178,8 @@ body = f'''</head>
 <p class="lead">Turkuaz 3D ve Bursa Su Tesisatçısı ES sitelerini biz hazırladık ve yayınlıyoruz. Nasıl çalıştığımızı görmek için inceleyin.</p>
 <a class="btn btn-primary" href="https://turkuaz3d.com" target="_blank" rel="noopener noreferrer">turkuaz3d.com'u İncele ↗</a>
 <a class="btn btn-outline" href="https://sutesisatcisies.com" target="_blank" rel="noopener noreferrer">sutesisatcisies.com'u İncele ↗</a></div>
-<div class="ref-badges"><a class="ref-badge" href="https://turkuaz3d.com" target="_blank" rel="noopener noreferrer">{ICON["globe"]}<span>turkuaz3d.com</span></a>
-<a class="ref-badge" href="https://sutesisatcisies.com" target="_blank" rel="noopener noreferrer">{ICON["globe"]}<span>sutesisatcisies.com</span></a></div>
+<div class="ref-badges"><a class="ref-badge" href="https://turkuaz3d.com" target="_blank" rel="noopener noreferrer"><img src="assets/ref-turkuaz3d.png" width="84" height="84" alt="Turkuaz 3D logosu" loading="lazy"><span>turkuaz3d.com</span></a>
+<a class="ref-badge" href="https://sutesisatcisies.com" target="_blank" rel="noopener noreferrer"><img src="assets/ref-su-tesisatcisi-es.png" width="84" height="84" alt="Bursa Su Tesisatçısı ES logosu" loading="lazy"><span>sutesisatcisies.com</span></a></div>
 </div></section>
 
 <section id="son-yazilar"><div class="container">
